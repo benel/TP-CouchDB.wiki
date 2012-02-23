@@ -3,9 +3,9 @@ L'architecture REST (transfert d'états de représentations) avec ses opération
 1. Cherchez dans le catalogue des extensions de Firefox celle qui s'appelle "RESTClient". Installez la.
 Elle vous permettra de simuler ce que ferait une application consommatrice d'un service REST.
 
-2. Concevez et saisissez dans un navigateur votre CV en [JSON](http://en.wikipedia.org/wiki/JSON#Data_types.2C_syntax_and_example). 
+2. Concevez et saisissez dans un éditeur votre carte de visite en [JSON](http://en.wikipedia.org/wiki/JSON#Data_types.2C_syntax_and_example). 
 
-3. Avec le client REST, déposez votre CV dans la base située à l'adresse `http://lo10.iriscouch.com/curriculum/`. 
+3. Avec le client REST, déposez votre carte de visite dans la base située à l'adresse `http://lo10.iriscouch.com/address_book/`. 
 Quelle est la réponse ?
 Aurait-on pu le faire avec une autre méthode ? Quelle est la différence.
 
@@ -15,9 +15,7 @@ Envoyez la même requête à nouveau. Peut-on quand même dire que le PUT est "i
 
 5. Faites une requête de lecture deux fois de suite. Que se passe-t-il et pourquoi ?
 
-5. Supprimez votre CV dans la base. Que se passe-t-il et à quoi cela sert-il ? 
-DELETE ne peut pas avoir de contenu. Comment faire ? Testez votre idée avec comme nom d'attribut `rev`. 
-Une fois que vous avez trouvé la manière de faire. Envoyez la même requête à nouveau. Peut-on dire que le DELETE est "idempotent" ?
-
-
+5. Supprimez votre carte de visite de la base. Que se passe-t-il et à quoi cela sert-il ? 
+Comment faire sachant que DELETE ne peut pas avoir de contenu ? Testez votre idée avec comme nom d'attribut `rev`. 
+Une fois que vous avez trouvé la manière de faire, envoyez la même requête à nouveau. Peut-on dire que le DELETE est "idempotent" ?
 
