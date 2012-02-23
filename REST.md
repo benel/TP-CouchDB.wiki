@@ -16,8 +16,8 @@ Envoyez la même requête à nouveau. Peut-on quand même dire que le PUT est "i
 5. Faites une requête de lecture deux fois de suite. Que se passe-t-il et pourquoi ?
 
 5. Supprimez votre CV dans la base. Que se passe-t-il et à quoi cela sert-il ? 
-DELETE ne peut pas avoir de contenu. Comment faire ? Testez avec comme nom d'attribut `rev`. 
-Envoyez la même requête à nouveau. Peut-on quand même dire que le DELETE est "idempotent" ?
+DELETE ne peut pas avoir de contenu. Comment faire ? Testez votre idée avec comme nom d'attribut `rev`. 
+Une fois que vous avez trouvé la manière de faire. Envoyez la même requête à nouveau. Peut-on dire que le DELETE est "idempotent" ?
 
 
 
