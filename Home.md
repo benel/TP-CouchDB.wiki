@@ -1,4 +1,4 @@
-Développement de services et d'applications avec CouchDB
+Développement de services Web avec CouchDB
 
 1. [REST](REST)
 2. [Map/Reduce](MapReduce)
