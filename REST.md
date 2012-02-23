@@ -1,7 +1,7 @@
-L'architecture REST (transfert d'états de représentations) avec ses opérations de création, lecture, mise à jour et suppression est particulièrement adaptée à la gestion de données. Certaines bases de données dites "NoSQL" (ou plutôt "post-relationnelles"), l'ont adoptée pour la conception de leur API. C'est le cas de CouchDB, projet de la Fondation Apache. 
+L'architecture REST (transfert d'états de représentations) avec ses opérations de création, lecture, mise à jour et suppression est particulièrement adaptée à la gestion de données. Certaines bases de données dites "NoSQL" (on devrait plutôt dire "post-relationnelles"), l'ont adoptée pour la conception de leur API. C'est le cas de CouchDB, projet de la Fondation Apache. 
 
 1. Cherchez dans le catalogue des extensions de Firefox celle qui s'appelle "RESTClient". Installez la.
-Elle vous permettra de simuler ce que ferait l'application consommatrice d'un service Web.
+Elle vous permettra de simuler ce que ferait une application consommatrice d'un service REST.
 
 2. Concevez et saisissez dans un navigateur votre CV en JSON. 
 
@@ -13,12 +13,11 @@ Aurait-on pu le faire avec une autre méthode ? Quelle est la différence.
 Faites une lecture avant la mise à jour. Pourquoi cela règle-t-il le problème ?
 Envoyez la même requête à nouveau. Peut-on quand même dire que le PUT est "idempotent" ?
 
+5. Faites une requête de lecture deux fois de suite. Que se passe-t-il et pourquoi ?
+
 5. Supprimez votre CV dans la base. Que se passe-t-il et à quoi cela sert-il ? 
 DELETE ne peut pas avoir de contenu. Comment faire ? Testez avec comme nom d'attribut `rev`. 
 Envoyez la même requête à nouveau. Peut-on quand même dire que le DELETE est "idempotent" ?
-
-
-
 
 
 
