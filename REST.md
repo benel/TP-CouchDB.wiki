@@ -3,7 +3,7 @@ L'architecture REST (transfert d'états de représentations) avec ses opération
 1. Cherchez dans le catalogue des extensions de Firefox celle qui s'appelle "RESTClient". Installez la.
 Elle vous permettra de simuler ce que ferait une application consommatrice d'un service REST.
 
-2. Concevez et saisissez dans un navigateur votre CV en JSON. 
+2. Concevez et saisissez dans un navigateur votre CV en [JSON](http://en.wikipedia.org/wiki/JSON#Data_types.2C_syntax_and_example). 
 
 3. Avec le client REST, déposez votre CV dans la base située à l'adresse `http://lo10.iriscouch.com/curriculum/`. 
 Quelle est la réponse ?
