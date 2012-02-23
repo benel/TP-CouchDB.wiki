@@ -5,7 +5,7 @@ Elle vous permettra de simuler ce que ferait une application consommatrice d'un 
 
 2. Concevez et saisissez dans un navigateur votre CV en JSON. 
 
-3. Avec le client REST, déposez votre CV dans la base située à l'adresse `http://lo10.iriscouch.com/curriculum`. 
+3. Avec le client REST, déposez votre CV dans la base située à l'adresse `http://lo10.iriscouch.com/curriculum/`. 
 Quelle est la réponse ?
 Aurait-on pu le faire avec une autre méthode ? Quelle est la différence.
 
