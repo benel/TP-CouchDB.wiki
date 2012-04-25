@@ -11,13 +11,13 @@ Avant de commencer
 
 4. Éditez le fichier `_id` et remplacez `student` par votre nom :
 
-4. Éditez le fichier `.couchapprc` en y mettant le contenu qui suit :
+4. Éditez le fichier `.couchapprc` avec le contenu qui suit en remplaçant LOGIN et PASSWORD par ceux qui vous ont été donnés :
 
     ```javascript
     {
       "env": {
         "default": {
-           "db":"http://lo10.iriscouch.com/students_mobility"
+           "db":"http://LOGIN:PASSWORD@lo10.iriscouch.com/students_mobility"
         }
       }
     }
