@@ -5,17 +5,19 @@ Avant de commencer
 
 2. Récupérez le code permettant de gérer les départs à l'étranger :
 
-        couchapp clone http://lo10.iriscouch.com/students_mobility_final/_design/student
+        couchapp clone http://lo10.iriscouch.com/students_mobility/_design/student
 
 3. Examinez le dossier correspondant créé sur votre disque dur, repérez les vues créées la dernière fois, l'endroit où on définit les paramètres avec lesquelles elles seront appelées ainsi que les mises en forme de ces vues.
 
-4. Éditez le fichier `.couchapprc` en mettant dans son contenu (en remplaçant `VOTRENOM` par votre nom) :
+4. Éditez le fichier `_id` et remplacez `student` par votre nom :
+
+4. Éditez le fichier `.couchapprc` en y mettant le contenu qui suit :
 
     ```javascript
     {
       "env": {
         "default": {
-           "db":"http://lo10.iriscouch.com/students_mobility_final/_design/VOTRENOM"
+           "db":"http://lo10.iriscouch.com/students_mobility"
         }
       }
     }
