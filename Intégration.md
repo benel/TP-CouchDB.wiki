@@ -3,7 +3,7 @@ Avant de commencer
 
 1. Téléchargez et installez [CouchApp](http://couchapp.org/page/installing) sur votre ordinateur personnel.
 
-2. Récupérez le code permettant de gérer les départs à l'étranger. 
+2. Récupérez le code permettant de gérer les départs à l'étranger :
 
         couchapp clone http://lo10.iriscouch.com/students_mobility_final/_design/student
 
