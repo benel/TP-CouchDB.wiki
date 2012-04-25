@@ -6,5 +6,17 @@
 
 3. Examinez le dossier correspondant créé sur votre disque dur, en repérant ce que vous aviez fait la dernière fois, et en essayant de comprendre à quoi sert ce qui a été ajouté.
 
+4. Éditez le fichier `.couchapprc` en mettant dans son contenu (en remplaçant "VOTRENOM" par votre nom) :
+
+```javascript
+{
+  "env": {
+    "default": {
+       "db":"http://lo10.iriscouch.com/students_mobility_final/_design/VOTRENOM"
+    }
+  }
+}
+```
+
 
 
