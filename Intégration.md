@@ -27,7 +27,7 @@ Avant de commencer
 
         couchapp push
 
-6. Visitez le à l'adresse http://lo10.iriscouch.com/students_mobility_final/_design/VOTRENOM/_rewrite/?curriculum=MPL
+6. Visitez le à l'adresse http://lo10.iriscouch.com/students_mobility/_design/VOTRENOM/_rewrite/?curriculum=MPL
 
 Mise à jour dynamique d'une carte
 ---------------------------------
