@@ -9,7 +9,7 @@ Avant de commencer
 
 3. Examinez le dossier correspondant créé sur votre disque dur, en repérant ce que vous aviez fait la dernière fois, et en essayant de comprendre à quoi sert ce qui a été ajouté.
 
-4. Éditez le fichier `.couchapprc` en mettant dans son contenu (en remplaçant "VOTRENOM" par votre nom) :
+4. Éditez le fichier `.couchapprc` en mettant dans son contenu (en remplaçant `VOTRENOM` par votre nom) :
 
 ```javascript
 {
@@ -20,6 +20,12 @@ Avant de commencer
   }
 }
 ```
+
+5. Publiez votre site :
+
+        couchapp push
+
+6. Visitez le à l'adresse http://lo10.iriscouch.com/students_mobility_final/_design/VOTRENOM
 
 Mise à jour dynamique d'une carte
 ---------------------------------
