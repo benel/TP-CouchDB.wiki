@@ -9,9 +9,9 @@ Avant de commencer
 
 3. Examinez le dossier correspondant créé sur votre disque dur, repérez les vues créées la dernière fois, l'endroit où on définit les paramètres avec lesquelles elles seront appelées ainsi que les mises en forme de ces vues.
 
-4. Éditez le fichier `_id` et remplacez `student` par votre nom :
+4. Éditez le fichier `_id` et remplacez `student` par votre nom.
 
-4. Éditez le fichier `.couchapprc` avec le contenu qui suit en remplaçant LOGIN et PASSWORD par ceux qui vous ont été donnés :
+5. Éditez le fichier `.couchapprc` avec le contenu qui suit en remplaçant LOGIN et PASSWORD par ceux qui vous ont été donnés :
 
     ```javascript
     {
@@ -23,19 +23,29 @@ Avant de commencer
     }
     ```
 
-5. Publiez votre site :
+6. Publiez votre site :
 
         couchapp push
 
-6. Visitez le à l'adresse http://lo10.iriscouch.com/students_mobility/_design/VOTRENOM/_rewrite/?curriculum=MPL
+7. Visitez le à l'adresse http://lo10.iriscouch.com/students_mobility/_design/VOTRENOM/_rewrite/?curriculum=MPL
 
-Mise à jour dynamique d'une carte
----------------------------------
+Paramétrage à la volée d'une URL
+--------------------------------
 
+Pour l'instant, dans la première page, la carte indique l'UTT au lieu d'indiquer les universités d'accueil. 
 
+1. Dans `templates/universities.html`, en vous inspirant de la manière dont est générée la liste des universités, générez une carte qui contienne un marqueur pour chaque université d'accueil.
 
-Modification d'une convention de séjour
----------------------------------------
+2. Le code que vous venez de développer est-il exécuté du côté du client ou du côté du serveur ?
+
+Création d'un enregistrement
+----------------------------
+
+Pour l'instant, dans la page d'une université, la sélection de cours ne permet que d'afficher la convention d'étude au lieu de la créer dans la base de données.
+
+1. Dans `templates/courses.html`, remplacez la fenêtre de dialogue par une requête REST permettant de créer la convention d'étude dans la base de données. Vous utiliserez la méthode [ajax de JQuery](http://api.jquery.com/jQuery.ajax/). 
+
+2. Le code que vous venez de développer est-il exécuté du côté du client ou du côté du serveur ?
 
 
 
