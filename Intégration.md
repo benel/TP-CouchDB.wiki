@@ -38,8 +38,8 @@ Pour l'instant, dans la première page, la carte indique l'UTT au lieu d'indique
 
 2. Le code que vous venez de développer est-il exécuté du côté du client ou du côté du serveur ?
 
-Création d'un enregistrement
-----------------------------
+Envoi d'une requête Ajax
+-------------------------
 
 Pour l'instant, dans la page d'une université, la sélection de cours ne permet que d'afficher la convention d'étude au lieu de la créer dans la base de données.
 
