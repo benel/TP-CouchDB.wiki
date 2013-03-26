@@ -11,4 +11,4 @@ Adaptateur (inversé) vers SMTP
 Mandataire d'authentification (LDAP)
 ------------------------------------
 
-* Nous utiliserons les commandes `bind` et `unbind` de la bibliothèque [ldapjs].
+* Nous utiliserons les commandes `bind` et `unbind` de la bibliothèque [ldapjs](http://ldapjs.org/).
