@@ -1,7 +1,7 @@
 * Installez [Node.js](http://nodejs.org)
 * Installez les bibliothèques qui nous seront nécessaires :
 
-    npm install follow emailjs ldapjs
+        npm install follow emailjs ldapjs
 
 Adaptateur (inversé) vers SMTP
 ------------------------------
