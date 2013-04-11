@@ -7,7 +7,7 @@ Avant de commencer
 
         couchapp clone http://lo10.iriscouch.com/students_mobility/_design/student
 
-3. Examinez le dossier correspondant créé sur votre disque dur, repérez les vues créées la dernière fois, l'endroit où on définit les paramètres avec lesquelles elles seront appelées ainsi que les mises en forme de ces vues (pour plus de lisibilité : [fichier formaté](https://gist.github.com/benel/5361996)).
+3. Examinez le dossier correspondant créé sur votre disque dur : repérez d'abord les vues créées la dernière fois, puis l'endroit où on définit les paramètres avec lesquelles elles seront appelées (une fois que vous avez trouvé le fichier, étudiez le sous une [forme plus lisible](https://gist.github.com/benel/5361996)), enfin repérez la manière dont sont mises en forme les vues.
 
 4. Éditez le fichier `_id` et remplacez `student` par votre nom.
 
@@ -46,5 +46,4 @@ Pour l'instant, dans la page d'une université, la sélection de cours ne permet
 1. Dans `templates/courses.html`, remplacez la fenêtre de dialogue par une requête REST permettant de créer la convention d'étude dans la base de données. Vous utiliserez la méthode [ajax de JQuery](http://api.jquery.com/jQuery.ajax/). 
 
 2. Le code que vous venez de développer est-il exécuté du côté du client ou du côté du serveur ?
-
 
