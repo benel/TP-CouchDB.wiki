@@ -8,7 +8,7 @@ Adaptateur (inversé) vers SMTP
 
 * Consultez (rapidement) la documentation de CouchDB sur les [notifications de mise à jour](http://guide.couchdb.org/editions/1/fr/notifications.html). Quel est l'intérêt de cette technique vue en cours ?
 * Consultez les bibliothèques [follow](https://github.com/iriscouch/follow/blob/master/README.md) et [emailjs](https://github.com/eleith/emailjs/blob/master/Readme.md).
-* À l'aide de ces bibliothèques, écrivez avec Node.js un petit client qui scrutera les modifications de votre logiciel de gestion des départs à l'étranger. Quand la convention d'étude concernera la filière MPL vous m'enverrez un courriel via le serveur SMTP de l'UTT.
+* À l'aide de ces bibliothèques, écrivez avec Node.js un petit client qui scrutera les modifications de votre logiciel de gestion des départs à l'étranger. À chaque modification d'une convention d'étude concernant la filière MPL, le logiciel m'enverra un courriel via le serveur SMTP de l'UTT.
 
 Mandataire d'authentification (LDAP)
 ------------------------------------
