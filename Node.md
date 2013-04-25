@@ -16,3 +16,4 @@ Mandataire d'authentification (LDAP)
 * Étudiez le code Node.js d'un [proxy HTTP](http://www.catonmat.net/c/41023). Expliquez pourquoi et comment le "streaming" est utilisé.
 * Inspirez vous de ce code pour écrire un reverse proxy capable de déléguer toutes les requêtes de `http://localhost:8080/FOO` vers ` http://lo10.iriscouch.com/students_mobility/_design/VOTRENOM/_rewrite/FOO`.
 * Modifiez ce code pour que seuls les étudiants et personnels de l'UTT puissent faire des requêtes. Pour cela votre reverse proxy se connectera au serveur LDAP de l'UTT. Vous utiliserez les commandes `bind` et `unbind` de la bibliothèque [ldapjs](http://ldapjs.org/).
+* Dans quel cas pourrait-on faire en parallèle les requêtes aux deux services ? Comment faire pour ne répondre qu'à la réception des deux ?
