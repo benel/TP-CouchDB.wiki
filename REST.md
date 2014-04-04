@@ -5,7 +5,7 @@ Elle vous permettra de simuler ce que ferait une application consommatrice d'un 
 
 2. Concevez et saisissez dans un éditeur votre carte de visite en [JSON](http://en.wikipedia.org/wiki/JSON#Data_types.2C_syntax_and_example). 
 
-3. Avec le client REST, déposez votre carte de visite dans la base située à l'adresse `http://lo10.iriscouch.com/address_book/`. 
+3. Avec le client REST, déposez votre carte de visite dans la base située à l'adresse `http://couchdb.test.hypertopic.org/address_book/`. 
 Quelle est la réponse ?
 Aurait-on pu le faire avec une autre méthode ? Quelle est la différence.
 
@@ -18,4 +18,3 @@ Envoyez la même requête à nouveau. Peut-on quand même dire que le PUT est "i
 5. Supprimez votre carte de visite de la base. Que se passe-t-il et à quoi cela sert-il ? 
 Comment faire sachant que DELETE ne peut pas avoir de contenu ? Testez votre idée avec comme nom d'attribut `rev`. 
 Une fois que vous avez trouvé la manière de faire, envoyez la même requête à nouveau. Peut-on dire que le DELETE est "idempotent" ?
-
