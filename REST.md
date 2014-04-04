@@ -13,8 +13,6 @@ Aurait-on pu le faire avec une autre méthode ? Quelle est la différence.
 Faites une lecture avant la mise à jour. Pourquoi cela règle-t-il le problème ?
 Envoyez la même requête à nouveau. Peut-on quand même dire que le PUT est "idempotent" ?
 
-5. Faites une requête de lecture deux fois de suite. Que se passe-t-il et pourquoi ?
-
 5. Supprimez votre carte de visite de la base. Que se passe-t-il et à quoi cela sert-il ? 
-Comment faire sachant que DELETE ne peut pas avoir de contenu ? Testez votre idée avec comme nom d'attribut `rev`. 
-Une fois que vous avez trouvé la manière de faire, envoyez la même requête à nouveau. Peut-on dire que le DELETE est "idempotent" ?
+Comment faire sachant que DELETE ne peut pas avoir de contenu ? 
+Une fois que vous avez réussi à supprimer la carte, envoyez à nouveau la même requête. Peut-on dire que le DELETE est "idempotent" ?
