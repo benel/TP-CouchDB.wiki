@@ -9,6 +9,9 @@ Elle vous permettra de simuler ce que ferait une application consommatrice d'un 
 Quelle est la réponse ?
 Aurait-on pu le faire avec une autre méthode ? Quelle est la différence.
 
+3. Faites une requête de lecture deux fois de suite. Quel indice vous montre que la requête est sûre ?
+Expérimentez l'utilisation du cache.
+
 4. Modifiez le contenu et faites une mise à jour dans la base. Que se passe-t-il et à quoi cela sert-il ? 
 Faites une lecture avant la mise à jour. Pourquoi cela règle-t-il le problème ?
 Envoyez la même requête à nouveau. Peut-on quand même dire que le PUT est "idempotent" ?
