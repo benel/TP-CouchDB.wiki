@@ -10,7 +10,9 @@ Quelle est la réponse ?
 Aurait-on pu le faire avec une autre méthode ? Quelle est la différence.
 
 3. Faites une requête de lecture deux fois de suite. Quel indice vous montre que la requête est sûre ?
-Expérimentez l'utilisation du cache.
+Expérimentez l'utilisation du cache. 
+
+3. Selon les métadonnées, de quel type est le résultat obtenu à la suite d'une requête de lecture ? Quelles en sont les conséquences bonnes ou mauvaises dans le RESTClient et dans un navigateur ? Demandez expressément du JSON. Quelle est la différence ? Demandez du XML. Qu'obtenez-vous ? Demandez maintenant "du XML ou à défaut du JSON". Qu'obtenez-vous ? Comment s'appelle ce mécanisme de HTTP géré par CouchDB ?
 
 4. Modifiez le contenu et faites une mise à jour dans la base. Que se passe-t-il et à quoi cela sert-il ? 
 Faites une lecture avant la mise à jour. Pourquoi cela règle-t-il le problème ?
