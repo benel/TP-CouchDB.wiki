@@ -1,7 +1,32 @@
+Note installation sous Mac
+------------------------------
+
 * Installez [Node.js](http://nodejs.org)
 * Installez les bibliothèques qui nous seront nécessaires :
 
         npm install follow emailjs ldapjs
+
+Note installation sous Windows XP
+------------------------------
+* Créez un répertoire pour votre application de TP dans votre espace personnel.
+
+* Lancez l'invite de commande, puis rendez vous dans votre répertoire de travail.
+
+* Installez les modules follow et emailjs :
+
+        npm install follow emailjs
+
+L'installation du module ldapjs sous windows se déroule en deux étapes. 
+
+* Installez tout d'abord le module node-gyp avec le paramètre d'environnement de compilation, comme suit :
+
+        npm install node-gyp --msvs=2009
+		
+* De là, installez ldapjs
+
+        npm install ldapjs
+		
+* Quelques messages d'erreurs vont apparaître dû à la tentative d'installation d'une version plus récente de node-gyp. Ceux-ci n'auront pas de conséquences pour notre utilisation du module.
 
 Adaptateur (inversé) vers SMTP
 ------------------------------
