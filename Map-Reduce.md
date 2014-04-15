@@ -4,7 +4,7 @@ Le sujet du TP sera la gestion de l'historique des départs à l'étranger, dans
 
 1. Consultez (sans les modifier !) les [choix](http://couchdb.test.hypertopic.org/_utils/database.html?abroad/_all_docs) de vos camarades. Consultez la structure en JSON de chaque "learning agreement" et notez sur papier ce qui pourrait être leur modèle générique (leur "schéma" s'ils en avaient un).
 
-2. Que devrait-on compter pour aider les étudiants à choisir une université ? Créez une "vue temporaire" qui corresponde à cela. Dans la fonction *map* chaque appel de `emit`, émet une clef et une valeur associée. Ajoutez les quelques lignes en JavaScript nécessaires pour émettre les bonnes clefs (et éventuellement les bonnes valeurs). Dans le cas où vous avez des tableaux, vous pouvez faire une boucle avec `for each`.
+2. Que devrait-on compter pour aider les étudiants à choisir une université ? Créez une "vue temporaire" qui corresponde à cela. Dans la fonction *map* chaque appel de `emit`, émet une clef et une valeur associée. Ajoutez les quelques lignes en JavaScript nécessaires pour émettre les bonnes clefs (et éventuellement les bonnes valeurs). Dans le cas où vous avez des tableaux, vous pouvez faire une boucle avec `for each ... in`.
 
 3. Quand la fonction *map* vous convient, utilisez pour la fonction *reduce* la fonction prédéfinie (`_sum`, `_count`, ou `_stats`) qui vous semble convenir. Testez le résultat et enregistrez votre vue (dans un "design document" à votre nom).
 
