@@ -1,7 +1,7 @@
 Avant de commencer
 ------------------
 
-1. Téléchargez et installez [CouchApp](http://couchapp.org/page/installing) sur votre ordinateur personnel.
+1. [CouchApp](http://couchapp.org/page/installing) doit être installé sur votre ordinateur.
 
 2. Récupérez le code permettant de gérer les départs à l'étranger :
 
@@ -27,7 +27,9 @@ Avant de commencer
 
         couchapp push
 
-7. Visitez le à l'adresse http://lo10.iriscouch.com/students_mobility/_design/VOTRENOM/_rewrite/?curriculum=MPL
+7. Visitez le à l'adresse http://couchdb.test.hypertopic.org/abroad/_design/VOTRENOM/_rewrite/?curriculum=MPL
+
+8. Dans la configuration de CouchDB, définissez un serveur virtuel (`vhost`) pour `VOTRENOM.couchdb.test.hypertopic.org` avec redirection vers `/abroad/_design/VOTRENOM/_rewrite/`.
 
 Paramétrage à la volée d'une URL
 --------------------------------
