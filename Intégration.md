@@ -29,7 +29,7 @@ Avant de commencer
 
 7. Visitez le à l'adresse http://couchdb.test.hypertopic.org/abroad/_design/VOTRENOM/_rewrite/?curriculum=MPL
 
-8. Dans la configuration de CouchDB, définissez un serveur virtuel (`vhost`) pour `VOTRENOM.couchdb.test.hypertopic.org` avec redirection vers `/abroad/_design/VOTRENOM/_rewrite/`.
+8. Dans la configuration de CouchDB, définissez un serveur virtuel (`vhost`) pour `VOTRENOM.couchdb.test.hypertopic.org` avec redirection vers `/abroad/_design/VOTRENOM/_rewrite/`. Testez votre nouveau serveur virtuel.
 
 Paramétrage à la volée d'une URL
 --------------------------------
