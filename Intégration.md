@@ -48,3 +48,8 @@ Pour l'instant, dans la page d'une université, la sélection de cours ne permet
 1. Dans `templates/courses.html`, remplacez la fenêtre de dialogue par une requête REST permettant de créer la convention d'étude dans la base de données. Vous utiliserez jQuery pour [récupérer les données nécessaires](http://api.jquery.com/category/selectors/) et [envoyer la requête](http://api.jquery.com/jQuery.ajax/). 
 
 2. Le code que vous venez de développer est-il exécuté du côté du client ou du côté du serveur ?
+
+Mise à disposition d'une API
+----------------------------
+
+Pour faciliter l'intégration de votre service, offrez une représentation en JSON de vos ressources en plus de la représentation en HTML. Vous utiliserez la fonction [`provides`](http://couchdb.readthedocs.org/en/latest/query-server/javascript.html#provides) de CouchDB.
