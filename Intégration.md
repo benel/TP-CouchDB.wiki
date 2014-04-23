@@ -5,7 +5,7 @@ Avant de commencer
 
 2. Récupérez le code permettant de gérer les départs à l'étranger :
 
-        couchapp clone http://couchdb.test.hypertopic.org/abroad/_design/student
+        couchapp clone http://LOGIN:PASSWORD@couchdb.test.hypertopic.org/abroad/_design/student
 
 3. Examinez le dossier correspondant créé sur votre disque dur : repérez d'abord les vues créées la dernière fois, puis l'endroit où on définit les paramètres avec lesquelles elles seront appelées (une fois que vous avez trouvé le fichier, étudiez le sous une [forme plus lisible](https://gist.github.com/benel/5361996)), enfin repérez la manière dont sont mises en forme les vues.
 
