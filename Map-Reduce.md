@@ -10,4 +10,5 @@ Le sujet du TP sera la gestion de l'historique des départs à l'étranger, dans
 
 4. De même, créez une vue pour le choix des modules dans une université. Attention la vue doit être générique, c'est au moment de l'appel de la vue que vous choisirez l'université.  
 
-5. Testez l'appel de la vue par université avec une adresse du type : `http://couchdb.test.hypertopic.org/abroad/_design/VOTRENOM/_view/VOTREVUE?group=true&startkey=["UNEUNIVERSITÉ"]&endkey=["UNEUNIVERSITÉ",{}]`
+5. Testez l'appel de la vue (`query options`) en jouant sur les bornes inférieures et supérieures afin de n'obtenir que les résultats concernant une université donnée.
+
