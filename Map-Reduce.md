@@ -2,7 +2,7 @@ Le patron de conception Map/Reduce, en décomposant un traitement synthétique e
 
 Le sujet du TP sera la gestion de l'historique des départs à l'étranger, dans le but d'aider les étudiants à choisir les universités et les modules les plus adaptés à leur parcours pédagogique.
 
-1. Consultez (sans les modifier !) les [choix](http://couchdb.test.hypertopic.org/_utils/database.html?abroad/_all_docs) de vos camarades. Consultez la structure en JSON de chaque "learning agreement" et notez sur papier ce qui pourrait être leur modèle générique (leur "schéma" s'ils en avaient un).
+1. Consultez (sans les modifier !) les [choix](http://couchdb.test.hypertopic.org/_utils/fauxton/#/database/abroad/_all_docs) de vos camarades. Consultez la structure en JSON de chaque "learning agreement" et notez sur papier ce qui pourrait être leur modèle générique (leur "schéma" s'ils en avaient un).
 
 2. Que devrait-on compter pour aider les étudiants à choisir une université ? Créez une "vue temporaire" qui corresponde à cela. Dans la fonction *map* chaque appel de `emit`, émet une clef et une valeur associée. Ajoutez les quelques lignes en JavaScript nécessaires pour émettre les bonnes clefs (et éventuellement les bonnes valeurs). Dans le cas où vous avez des tableaux, vous pouvez faire une boucle avec `for each ... in`.
 
