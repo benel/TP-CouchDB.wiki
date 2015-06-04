@@ -45,7 +45,7 @@ Envoi d'une requête Ajax
 
 Pour l'instant, dans la page d'une université, la sélection de cours ne permet que d'afficher la convention d'étude au lieu de la créer dans la base de données.
 
-1. Dans `templates/agreement.html`, remplacez la fenêtre de dialogue par une requête REST permettant de mettre à jour la convention d'étude dans la base de données. Vous utiliserez jQuery pour [récupérer les données nécessaires](http://api.jquery.com/category/selectors/) dans le formulaire et [envoyer la requête](http://api.jquery.com/jQuery.ajax/). 
+1. Dans `templates/agreement.html`, remplacez la fenêtre de dialogue par une requête REST permettant de mettre à jour la convention d'étude dans la base de données. Vous utiliserez jQuery pour récupérer les données nécessaires [dans le formulaire](https://api.jquery.com/serializeArray/) et [envoyer la requête](http://api.jquery.com/jQuery.ajax/). 
 
 2. Le code que vous venez de développer est-il exécuté du côté du client ou du côté du serveur ?
 
