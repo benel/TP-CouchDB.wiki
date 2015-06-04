@@ -1,7 +1,7 @@
 Avant de commencer
 ------------------
 
-1. [CouchApp](http://couchapp.org/page/installing) doit être installé sur votre ordinateur.
+1. Vérifiez que `couchapp` est disponible en ligne de commande.
 
 2. Récupérez le code permettant de gérer les départs à l'étranger :
 
