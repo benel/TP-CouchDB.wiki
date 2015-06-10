@@ -32,7 +32,7 @@ Avant de commencer
 Paramétrage à la volée d'une URL
 --------------------------------
 
-Pour l'instant, dans la première page, la carte indique l'UTT et l'UTC au lieu d'indiquer les universités d'accueil. 
+Pour l'instant, dans la page des cours validés, la carte indique l'UTT et l'UTC au lieu d'indiquer les universités d'accueil. 
 
 1. Dans `templates/universities.html`, en vous inspirant de la manière dont est générée la liste des universités, générez une carte qui contienne un marqueur pour chaque université d'accueil.
 
