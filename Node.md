@@ -1,5 +1,5 @@
 * Vérifiez que `node` est disponible en ligne de commande.
-* Installez les bibliothèques qui nous seront nécessaires :
+* Installez dans votre dossier de travail les bibliothèques qui nous seront nécessaires :
 
         npm install follow emailjs ldapjs
 
