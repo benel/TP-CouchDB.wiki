@@ -15,5 +15,75 @@ Mandataire d'authentification (LDAP)
 
 * Étudiez le code Node.js d'un [proxy HTTP](http://www.catonmat.net/c/41023). Pour vous aider à comprendre son fonctionnement, changez le nom des variables en `requestIn`, `requestOut`, `responseIn` et `responseOut`. Expliquez pourquoi et comment le "streaming" est utilisé. 
 * Inspirez vous de ce code pour écrire un reverse proxy capable de déléguer toutes les requêtes de `http://localhost:8080/{chemin}` vers ` http://couchdb.test.hypertopic.org/abroad/_design/{votreNom}/_rewrite/{chemin}`.
-* Modifiez ce code pour que seuls les étudiants et personnels de l'UTT puissent faire des requêtes. Pour cela votre reverse proxy se connectera au serveur LDAP de l'UTT. Vous générerez une erreur 401, puis [récupérerez le login et le mot de passe dans la requête HTTP](http://stackoverflow.com/questions/5951552/basic-http-authentication-in-node-js/5957629#5957629), et utiliserez les commandes `bind` et `unbind` de la bibliothèque [ldapjs](http://ldapjs.org/).
+* Étudiez le code suivant:
+```javascript
+var http = require('http');
+var url = require('url');
+var ldap = require('ldapjs');
+var app = require('express')();
+
+var configuration = {
+  port: 8080,
+  upstreamHost: 'localhost',
+  upstreamPort: 5984,
+  upstreamPath: '',
+  ldapUrl: 'ldap://ldap.hypertopic.org',
+  ldapId: 'cn', 
+  ldapBase: 'dc=hypertopic,dc=org' 
+};
+
+/**
+ * @implement Express middleware.
+ */
+function parseHttpCredentials(request, response, next) {
+  var authorization = request.headers.authorization;
+  if (authorization) {
+    var token = authorization.split(" ");
+    if (token[0]=='Basic' && token.length>1) {
+      var credentials = new Buffer(token[1], 'base64').toString().split(':');
+      request.auth = {
+        login: credentials[0],
+        password: credentials.length>1 ? credentials[1] : ""
+      };
+    }
+    next();
+  } else {
+    response.setHeader('WWW-Authenticate', 'Basic realm=Authorization Required');
+    response.sendStatus(401);
+  }
+}
+
+/**
+ * @implement Express middleware.
+ */
+function checkAuthenticationOnLDAP(request, response, next) {
+  var auth = request.auth;
+  var directory = ldap.createClient({url: configuration.ldapUrl});
+  var ldapDn = configuration.ldapId + '=' + auth.login + ',' + configuration.ldapBase;
+  directory.bind(ldapDn, auth.password, function(err) {
+    if (err) {
+      response.setHeader('WWW-Authenticate', 'Basic realm=Authorization Required');
+      response.sendStatus(401);
+    } else {
+      directory.unbind();
+      next();
+    }
+  });
+}
+
+/**
+ * @implement Express middleware.
+ */
+function proxy(requestIn, responseOut, next) {
+  responseOut.send('À vous de le faire...');
+}
+
+app.all('*', proxy);
+
+app.listen(configuration.port, function() {
+  console.log('Server running port ' + configuration.port);
+});
+```
+* Étudiez chaque middleware et documentez le. Implémentez le proxy en vous basant sur ce que vous avez fait plus haut.
+* Modifiez ce code pour que seuls les étudiants et personnels de l'UTT puissent faire des requêtes (pour cela votre reverse proxy se connectera au serveur LDAP de l'UTT). 
 * Dans quel cas pourrait-on faire en parallèle les requêtes aux deux services ? Comment faire pour ne répondre qu'à la réception des deux ?
