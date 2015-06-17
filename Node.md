@@ -3,22 +3,15 @@
 
         npm install follow emailjs ldapjs express
 
-Adaptateur (inversé) vers SMTP
-------------------------------
-
-* Consultez (rapidement) la documentation de CouchDB sur les [notifications de mise à jour](http://guide.couchdb.org/editions/1/fr/notifications.html). Quel est l'intérêt de cette technique vue en cours ?
-* À l'aide de la bibliothèque [follow](https://github.com/iriscouch/follow/blob/master/README.md), écrivez avec Node.js un petit client qui scrutera les modifications de votre logiciel de gestion des départs à l'étranger. 
-* À l'aide de la bibliothèque [emailjs](https://github.com/eleith/emailjs/blob/master/Readme.md), modifiez votre client de sorte qu'à chaque modification d'une convention d'étude, il envoie un courriel au responsable de filière correspondant. Vous utiliserez le serveur SMTP de l'UTT.
-
 Mandataire d'authentification (LDAP)
 ------------------------------------
 
 * Étudiez le code Node.js d'un [proxy HTTP](http://www.catonmat.net/c/41023). Pour vous aider à comprendre son fonctionnement, changez le nom des variables en `requestIn`, `requestOut`, `responseIn` et `responseOut`. Expliquez pourquoi et comment le "streaming" est utilisé. 
 * Inspirez vous de ce code pour écrire un reverse proxy capable de déléguer toutes les requêtes de `http://localhost:8080/{chemin}` vers ` http://couchdb.test.hypertopic.org/abroad/_design/{votreNom}/_rewrite/{chemin}`.
 * Étudiez le code suivant:
+
 ```javascript
 var http = require('http');
-var url = require('url');
 var ldap = require('ldapjs');
 var app = require('express')();
 
@@ -26,7 +19,7 @@ var configuration = {
   port: 8080,
   upstreamHost: 'localhost',
   upstreamPort: 5984,
-  upstreamPath: '',
+  upstreamPath: '/abroad/_design/student/_rewrite',
   ldapUrl: 'ldap://ldap.hypertopic.org',
   ldapId: 'cn', 
   ldapBase: 'dc=hypertopic,dc=org' 
@@ -86,3 +79,10 @@ app.listen(configuration.port, function() {
 ```
 * Documentez chaque middleware. Implémentez le proxy en vous basant sur ce que vous avez fait plus haut.
 * Modifiez ce code pour que seuls les étudiants et personnels de l'UTT puissent faire des requêtes (pour cela votre reverse proxy se connectera au serveur LDAP de l'UTT). 
+
+Adaptateur (inversé) vers SMTP
+------------------------------
+
+* Consultez (rapidement) la documentation de CouchDB sur les [notifications de mise à jour](http://guide.couchdb.org/editions/1/fr/notifications.html). Quel est l'intérêt de cette technique vue en cours ?
+* À l'aide de la bibliothèque [follow](https://github.com/iriscouch/follow/blob/master/README.md), écrivez avec Node.js un petit client qui scrutera les modifications de votre logiciel de gestion des départs à l'étranger. 
+* À l'aide de la bibliothèque [emailjs](https://github.com/eleith/emailjs/blob/master/Readme.md), modifiez votre client de sorte qu'à chaque modification d'une convention d'étude, il envoie un courriel au responsable de filière correspondant. Vous utiliserez le serveur SMTP de l'UTT.
