@@ -84,6 +84,6 @@ app.listen(configuration.port, function() {
   console.log('Server running port ' + configuration.port);
 });
 ```
-* Étudiez chaque middleware et documentez le. Implémentez le proxy en vous basant sur ce que vous avez fait plus haut.
+* Documentez chaque middleware. Implémentez le proxy en vous basant sur ce que vous avez fait plus haut.
 * Modifiez ce code pour que seuls les étudiants et personnels de l'UTT puissent faire des requêtes (pour cela votre reverse proxy se connectera au serveur LDAP de l'UTT). 
 * Dans quel cas pourrait-on faire en parallèle les requêtes aux deux services ? Comment faire pour ne répondre qu'à la réception des deux ?
