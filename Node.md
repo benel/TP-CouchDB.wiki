@@ -1,7 +1,7 @@
 * Vérifiez que `node` est disponible en ligne de commande.
 * Installez dans votre dossier de travail les bibliothèques qui nous seront nécessaires :
 
-        npm install follow emailjs ldapjs
+        npm install follow emailjs ldapjs express
 
 Adaptateur (inversé) vers SMTP
 ------------------------------
