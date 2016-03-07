@@ -17,7 +17,7 @@ Avant de commencer
     {
       "env": {
         "default": {
-           "db":"http://LOGIN:PASSWORD@couchdb.test.hypertopic.org/abroad"
+           "db":"http://couchdb.test.hypertopic.org/abroad"
         }
       }
     }
