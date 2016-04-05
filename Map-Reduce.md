@@ -11,7 +11,9 @@ Vues Map/Reduce
 
 3. Que devrait-on compter pour aider les étudiants à choisir une université ? Créez une "vue temporaire" qui corresponde à cela. Dans la fonction *map* chaque appel de `emit`, émet une clef et une valeur associée. Ajoutez les quelques lignes en JavaScript nécessaires pour émettre les bonnes clefs (et éventuellement les bonnes valeurs). Dans le cas où vous avez des tableaux, vous pouvez faire une boucle avec `for each ... in`.
 
-4. Quand la fonction *map* vous convient, utilisez pour la fonction *reduce* la fonction prédéfinie (`_sum`, `_count`, ou `_stats`) qui vous semble convenir. Testez le résultat et enregistrez votre vue en tant que `choose_university`.
+4. Quand la fonction *map* vous convient, utilisez pour la fonction *reduce* la fonction prédéfinie (`_sum`, `_count`, ou `_stats`) qui vous semble convenir. Testez le résultat et enregistrez votre vue en tant que `choose_university`. 
+
+4. Que se passe-t-il quand on choisit un `group_level` de 1. À quoi pourrait servir cette liste ?
 
 5. De même, créez une vue pour le choix des modules dans une université. Attention la vue doit être générique, c'est au moment de l'appel de la vue que vous choisirez l'université. Enregistrez votre vue en tant que `choose_course`. 
 
@@ -22,4 +24,12 @@ Listes en HTML
 
 1. Récupérez le code permettant de gérer les départs à l'étranger :
 
-    couchapp clone http://couchdb.test.hypertopic.org/abroad/_design/student
+         couchapp clone http://127.0.0.1:5984/abroad/_design/student
+
+2. Vous pouvez désormais modifier le code puis le tester avec : 
+
+         couchapp push --browse http://127.0.0.1:5984/abroad/_design/student
+
+3. En partant du fichier `rewrites.json`, localisez la liste des universités et analysez le code. Modifiez votre vue en conséquence pour que la liste fonctionne (y compris quand il n'y a aucune sélection).
+
+4. De la même manière, localisez la liste des cours. Modifiez votre vue en conséquence pour que la liste fonctionne (y compris en conservant le premier intitulé lors de la réduction).
