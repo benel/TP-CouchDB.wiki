@@ -40,7 +40,7 @@ Listes en HTML
 
 2. Vous pouvez désormais modifier le code puis le tester avec : 
 
-        couchapp push --browse http://127.0.0.1:5984/abroad/_design/student
+        couchapp push --browse 
 
 3. En partant du fichier `rewrites.json`, localisez la liste des universités et analysez le code. Modifiez votre vue en conséquence pour que la liste fonctionne (y compris quand il n'y a aucune sélection).
 
