@@ -5,7 +5,7 @@ Le sujet du TP sera la gestion de l'historique des départs à l'étranger, dans
 Vues Map/Reduce
 ---------------
 
-1. À partir de l'[interface utilisateur de CouchDB](http://127.0.0.1:5984/_utils/fauxton/), synchronisez la base `http://couchdb.test.hypertopic.org/abroad` pour en faire une copie locale.
+1. À partir de l'[interface utilisateur de CouchDB](http://127.0.0.1:5984/_utils/), synchronisez la base `http://couchdb.test.hypertopic.org/abroad` pour en faire une copie locale de même nom.
 
 2. Dans la base `abroad`, consultez les choix de vos camarades. Analysez la structure en JSON de chaque "learning agreement" et notez sur papier ce qui pourrait être leur modèle générique (leur "schéma" s'ils en avaient un).
 
@@ -17,7 +17,7 @@ Vues Map/Reduce
 
 5. De même, créez une vue pour le choix des modules dans une université. Attention la vue doit être générique, c'est au moment de l'appel de la vue que vous choisirez l'université. Enregistrez votre vue en tant que `choose_course`. 
 
-6. Testez l'appel de la vue (`query options`) en jouant sur les bornes inférieures et supérieures afin de n'obtenir que les résultats concernant une université donnée.
+6. Dans la [nouvelle interface](http://127.0.0.1:5984/_utils/fauxton/), testez l'appel de la vue (`query options`) en jouant sur les bornes inférieures et supérieures afin de n'obtenir que les résultats concernant une université donnée.
 
 Listes en HTML
 --------------
