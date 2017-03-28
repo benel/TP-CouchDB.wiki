@@ -1,4 +1,4 @@
-# HTTP : Un protocole générique
+## HTTP : Un protocole générique
 
 L'architecture REST (transfert d'états de représentations) avec ses opérations de création, lecture, mise à jour et suppression est particulièrement adaptée à la gestion de données. Aussi, certaines bases de données dites "NoSQL" (on devrait plutôt dire "post-relationnelles"), l'ont adoptée pour la conception de leur API. C'est le cas de CouchDB, projet de la Fondation Apache. 
 
@@ -27,7 +27,7 @@ Repérez les différentes parties de la réponse et leur présentation dans REST
 
 10. Envoyez une seconde fois la même requête. A-t-on supprimé une autre fiche ? Qu'en déduisez-vous sur les propriétés de `DELETE` ?
 
-# Un protocole générique pour faire du sur-mesure
+## Un protocole générique... pour faire du sur-mesure !
 
 Au fur et à mesure des séances, vous développerez "Cuicui", un Twitter français pour les intranets.
 Pour cette première séance, c'est nous qui avons développé deux fonctionnalités de l'API pour vous.
