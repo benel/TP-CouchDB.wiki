@@ -44,7 +44,7 @@ Cette dernière commande a créé la base de données "cuicui" et à l'intérieu
 Par conséquent le point d'entrée (*endpoint*) de votre API sur mesure est : `http://127.0.0.1:5984/cuicui/_design/app/_rewrite/`. Vous trouvez ça long, inesthétique et compliqué ? Nous aussi.
 C'est pourquoi nous vous avons configuré un serveur virtuel dont le point d'entrée est `http://cuicui.local:5984/`.
 
-1. Créez un gazouillis (tweet). L'objet doit avoir un attribut `text` et un attribut `user`.
+1. Créez un gazouillis (*tweet*). L'objet doit avoir un attribut `text` et un attribut `user`.
 
 2. Faites une requête de lecture sur cet objet. Quelles sont les deux différences par rapport au fonctionnement normal ?
 
