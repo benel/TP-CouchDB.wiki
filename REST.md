@@ -29,7 +29,7 @@ Repérez les différentes parties de la réponse et leur présentation dans REST
 
 # Un protocole générique pour faire du sur-mesure
 
-Au fur et à mesure des séances, vous développerez "Cuicui", un clone de Twitter interne à l'UTT.
+Au fur et à mesure des séances, vous développerez "Cuicui", un Twitter français pour les intranets.
 Pour cette première séance, c'est nous qui avons développé deux fonctionnalités de l'API pour vous.
 
 Installez les en tapant dans un terminal : 
