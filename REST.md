@@ -17,11 +17,11 @@ Repérez les différentes parties de la réponse et leur présentation dans REST
 
 5. Cherchez dans le cours comment indiquer dans la requête la révision sur laquelle vous vous êtes basé. Recommencez la mise à jour.
 
-6. Vous voulez maintenant créer la fiche de "Eve Moneypenny" mais cette fois-ci avec `POST`. Vérifiez dans le cours en quoi la forme de l'URI avec `POST` est différente de celle avec `PUT`. Créez la. Quelle information manque-t-il au système ? Recommencez en conséquence. Observez la réponse. Comment a été déterminée son URI ? Notez dans un coin son URI et son Etag.
+6. Vous voulez maintenant créer la fiche de "Eve Moneypenny" mais cette fois-ci avec `POST`. Vérifiez dans le cours en quoi la forme de l'URI avec `POST` est différente de celle avec `PUT`. Créez la. Quelle information manque-t-il au système ? Recommencez en conséquence. Observez la réponse. Comment a été déterminée son URI ? Notez dans un coin son URI et son `Etag`.
 
 7. Envoyez une seconde fois la même requête. Quelle est l'URI ? Qu'en déduisez-vous sur les propriétés par défaut de POST et de PUT respectivement ? Comment vous l'expliquez-vous ?
 
-8. Sans changer l'URI, que peut-on modifier pour que POST gagne cette propriété ? Testez le. Notez bien qu'ici cette propriété résulte d'un choix : elle n'est pas garantie par la spécification du protocole HTTP.
+8. Sans changer l'URI, que peut-on modifier pour que `POST` gagne cette propriété ? Testez le. Notez bien qu'ici cette propriété résulte d'un choix : elle n'est pas garantie par la spécification du protocole HTTP.
 
 9. En vous basant sur l'URI et l'Etag notés plus haut, supprimez la fiche de la première "Eve Moneypenny".
 
