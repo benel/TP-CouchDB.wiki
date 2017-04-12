@@ -19,10 +19,17 @@ L'interface utilisateur de CouchdDB se trouve à l'adresse <http://127.0.0.1:598
 
 ### par utilisateur
 
-- Dans le design document "app", créez une vue triant les gazouillis par auteur. Attention : inutile d'émettre une valeur.
+- Dans le design document "app", créez une vue triant les tweets par auteur. Attention : inutile d'émettre une valeur.
 - En utilisant les options de requête, faites une sélection sur un des utilisateurs. Observez également le résultat brut (et l'URI correspondante) de l'API.
 
 ### par hashtag
 
 - Créez une vue triant les gazouillis par hashtag. Attention : il peut y avoir plusieurs hashtags (il faut donc plusieurs émissions de clefs), et par ailleurs ils sont incorporés au texte du message.
 
+## Trier pour collationner
+
+- Modifiez la première vue (par utilisateur) pour prendre en compte les tweets *mentionnant* l'utilisateur.
+
+## Trier pour... trier
+
+- Modifiez la première et la seconde vue pour trier les tweets par ordre antichronologique.
