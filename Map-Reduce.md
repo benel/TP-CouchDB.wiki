@@ -21,12 +21,12 @@ couchapp push
 
 ### par utilisateur
 
-- Dans le design document "app", créez une vue triant les tweets par auteur. Attention : inutile d'émettre une valeur.
+- Dans un nouveau design document, créez une vue triant les tweets par auteur. Attention : inutile d'émettre une valeur.
 - En utilisant les options de requête, faites une sélection sur un des utilisateurs. Observez également le résultat brut (et l'URI correspondante) de l'API. Comment s'appellent ces paramètres ?
 
 ### par hashtag
 
-- Créez une vue triant les gazouillis par hashtag. Attention : il peut y avoir plusieurs hashtags (il faut donc plusieurs émissions de clefs), et par ailleurs ils sont incorporés au texte du message.
+- Dans votre design document, créez une vue triant les tweets par hashtag. Attention : il peut y avoir plusieurs hashtags (il faut donc plusieurs émissions de clefs), et par ailleurs ils sont incorporés au texte du message.
 
 ## Trier pour collationner
 
