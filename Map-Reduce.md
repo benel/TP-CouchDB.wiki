@@ -29,13 +29,16 @@ couchapp push
 
 ### par hashtag
 
-- Dans votre design document, créez une vue triant les tweets par hashtag. Attention : il peut y avoir plusieurs hashtags (il faut donc plusieurs émissions de clefs), et par ailleurs ils sont incorporés au texte du message.
+- Dans votre design document, créez une vue nommée `by_hashtag` triant les tweets par hashtag. Attention : il peut y avoir plusieurs hashtags (il faut donc plusieurs émissions de clefs), et par ailleurs ils sont incorporés au texte du message.
 
 [[TEST](http://127.0.0.1:15984/cuicui/_design/app2/_view/by_hashtag?include_docs=true&start_key="%23matin"&end_key="%23matin")|[CORRECTION](https://github.com/benel/TP-CouchDB/commit/d9715fb8f3dbc2bebcafba713ba9a5fb39b75668)]
 
 ## Trier pour collationner
 
 - Modifiez la première vue (par utilisateur) pour prendre en compte les tweets *mentionnant* l'utilisateur.
+
+[[TEST](http://127.0.0.1:15984/cuicui/_design/app2/_view/by_user?include_docs=true&start_key="@tartempion"&end_key="@tartempion")
+|[CORRECTION](https://github.com/benel/TP-CouchDB/commit/538922208f0f7901cb11ff60200d0deda54cf0d1)]
 
 ## Trier pour... trier
 
