@@ -7,12 +7,12 @@ L'interface utilisateur de CouchdDB se trouve à l'adresse <http://127.0.0.1:598
 - S'il y a une base de données nommée "cuicui", supprimez la.
 - Si sur le bureau, il y a un dossier nommé "TP-CouchDB", supprimez le.
 - Dans un terminal, tappez : 
-
-    cd Desktop
-     git clone --branch TP2 https://github.com/benel/TP-CouchDB.git
-     cd TP-CouchDB
-     couchapp push
-
+```shell
+cd Desktop
+git clone --branch TP2 https://github.com/benel/TP-CouchDB.git
+cd TP-CouchDB
+couchapp push
+```
 - Dans l'interface utilisateur de CouchDB, listez tous les documents... avec leur contenu ! Observez également le résultat brut de l'API. Repérez les noms et la structure des différents attributs. 
 
 ## Trier pour sélectionner
