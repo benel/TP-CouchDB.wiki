@@ -21,8 +21,10 @@ couchapp push
 
 ### par utilisateur
 
-- Dans un nouveau design document, créez une vue triant les tweets par auteur. Attention : inutile d'émettre une valeur.
+- Dans un nouveau design document nommé `app2`, créez une vue nommée `by_user` triant les tweets par auteur. Attention : inutile d'émettre une valeur.
 - En utilisant les options de requête, faites une sélection sur un des utilisateurs. Observez également le résultat brut (et l'URI correspondante) de l'API. Comment s'appellent ces paramètres ?
+
+[Test](http://127.0.0.1:15984/cuicui/_design/app2/_view/by_user?include_docs=true&start_key="tartempion"&end_key="tartempion")[Correction](https://github.com/benel/TP-CouchDB/commit/057f7dcf9595a4e39408e61b4cd698ecf24f8ce7)
 
 ### par hashtag
 
