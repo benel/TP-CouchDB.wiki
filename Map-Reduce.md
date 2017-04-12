@@ -5,8 +5,8 @@ Le patron de conception Map/Reduce, en décomposant un traitement synthétique e
 L'interface utilisateur de CouchdDB se trouve à l'adresse <http://127.0.0.1:5984/_utils>.
 
 - S'il y a une base de données nommée "cuicui", supprimez la.
-- Si sur le bureau, il y a un dossier nommé "TP-CouchDB", supprimez le.
-- Dans un terminal, tappez : 
+- S'il y a un dossier sur le bureau nommé "TP-CouchDB", supprimez le.
+- Dans un terminal, tapez : 
 ```shell
 cd Desktop
 git clone --branch TP2 https://github.com/benel/TP-CouchDB.git
