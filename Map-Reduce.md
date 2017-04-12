@@ -46,4 +46,4 @@ couchapp push
 
 - Modifiez les options de la requête pour que l'ordre soit *antichronologique*.
 
-[[TEST](http://127.0.0.1:5984/cuicui/_design/app2/_view/by_user?include_docs=true&start_key=["@tartempion",{}]&end_key=["@tartempion"]&descending=true)]]
+[[TEST](http://127.0.0.1:5984/cuicui/_design/app2/_view/by_user?include_docs=true&start_key=["@tartempion",{}]&end_key=["@tartempion"]&descending=true)]
