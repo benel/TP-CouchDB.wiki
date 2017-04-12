@@ -22,7 +22,7 @@ couchapp push
 ### par utilisateur
 
 - Dans le design document "app", créez une vue triant les tweets par auteur. Attention : inutile d'émettre une valeur.
-- En utilisant les options de requête, faites une sélection sur un des utilisateurs. Observez également le résultat brut (et l'URI correspondante) de l'API.
+- En utilisant les options de requête, faites une sélection sur un des utilisateurs. Observez également le résultat brut (et l'URI correspondante) de l'API. Comment s'appellent ces paramètres ?
 
 ### par hashtag
 
@@ -34,4 +34,5 @@ couchapp push
 
 ## Trier pour... trier
 
-- Modifiez la première et la seconde vue pour trier les tweets par ordre antichronologique.
+- Modifiez la première et la seconde vue pour trier les tweets par ordre chronologique. Quelle forme doit prendre la clef ? Vérifiez que le format utilisé pour la date est compatible avec un tri.
+- Modifiez le travail précédent pour que l'ordre soit *antichronologique*.
