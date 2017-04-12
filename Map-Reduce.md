@@ -24,27 +24,27 @@ couchapp push
 - Dans un nouveau design document nommé `app2`, créez une vue nommée `by_user` triant les tweets par auteur. Attention : inutile d'émettre une valeur.
 - En utilisant les options de requête, faites une sélection sur un des utilisateurs. Observez également le résultat brut (et l'URI correspondante) de l'API. Comment s'appellent ces paramètres ?
 
-[[TEST](http://127.0.0.1:15984/cuicui/_design/app2/_view/by_user?include_docs=true&start_key="tartempion"&end_key="tartempion")
+[[TEST](http://127.0.0.1:5984/cuicui/_design/app2/_view/by_user?include_docs=true&start_key="tartempion"&end_key="tartempion")
 |[CORRECTION](https://github.com/benel/TP-CouchDB/commit/057f7dcf9595a4e39408e61b4cd698ecf24f8ce7)]
 
 ### par hashtag
 
 - Dans votre design document, créez une vue nommée `by_hashtag` triant les tweets par hashtag. Attention : il peut y avoir plusieurs hashtags (il faut donc plusieurs émissions de clefs), et par ailleurs ils sont incorporés au texte du message.
 
-[[TEST](http://127.0.0.1:15984/cuicui/_design/app2/_view/by_hashtag?include_docs=true&start_key="%23matin"&end_key="%23matin")|[CORRECTION](https://github.com/benel/TP-CouchDB/commit/d9715fb8f3dbc2bebcafba713ba9a5fb39b75668)]
+[[TEST](http://127.0.0.1:5984/cuicui/_design/app2/_view/by_hashtag?include_docs=true&start_key="%23matin"&end_key="%23matin")|[CORRECTION](https://github.com/benel/TP-CouchDB/commit/d9715fb8f3dbc2bebcafba713ba9a5fb39b75668)]
 
 ## Trier pour collationner
 
 - Modifiez la première vue (par utilisateur) pour prendre en compte les tweets *mentionnant* l'utilisateur.
 
-[[TEST](http://127.0.0.1:15984/cuicui/_design/app2/_view/by_user?include_docs=true&start_key="@tartempion"&end_key="@tartempion")
+[[TEST](http://127.0.0.1:5984/cuicui/_design/app2/_view/by_user?include_docs=true&start_key="@tartempion"&end_key="@tartempion")
 |[CORRECTION](https://github.com/benel/TP-CouchDB/commit/538922208f0f7901cb11ff60200d0deda54cf0d1)]
 
 ## Trier pour... trier
 
 - Modifiez la première et la seconde vue pour trier les tweets par ordre chronologique. Quelle forme doit prendre la clef ? Vérifiez que le format utilisé pour la date est compatible avec un tri.
 
-[[TEST](http://127.0.0.1:15984/cuicui/_design/app/_view/by_user?include_docs=true&start_key=["@tartempion"]&end_key=["@tartempion"])
+[[TEST](http://127.0.0.1:15984/cuicui/_design/app/_view/by_user?include_docs=true&start_key=["@tartempion"]&end_key=["@tartempion",{}])
 |[CORRECTION](https://github.com/benel/TP-CouchDB/commit/89f3903c0f0325eb4fe5c653f19f76296a43da9f)]
 
 - Modifiez le travail précédent pour que l'ordre soit *antichronologique*.
