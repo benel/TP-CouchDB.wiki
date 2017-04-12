@@ -44,9 +44,9 @@ couchapp push
 
 - Modifiez la première et la seconde vue pour trier les tweets par ordre chronologique. Quelle forme doit prendre la clef ? Vérifiez que le format utilisé pour la date est compatible avec un tri.
 
-[[TEST](http://127.0.0.1:15984/cuicui/_design/app/_view/by_user?include_docs=true&start_key=["@tartempion"]&end_key=["@tartempion",{}])
+[[TEST](http://127.0.0.1:5984/cuicui/_design/app2/_view/by_user?include_docs=true&start_key=["@tartempion"]&end_key=["@tartempion",{}])
 |[CORRECTION](https://github.com/benel/TP-CouchDB/commit/89f3903c0f0325eb4fe5c653f19f76296a43da9f)]
 
-- Modifiez le travail précédent pour que l'ordre soit *antichronologique*.
+- Modifiez les options de la requête pour que l'ordre soit *antichronologique*.
 
-[[TEST](http://127.0.0.1:15984/cuicui/_design/app/_view/by_user?include_docs=true&start_key=["@tartempion",{}]&end_key=["@tartempion"]&descending=true)
+[[TEST](http://127.0.0.1:5984/cuicui/_design/app2/_view/by_user?include_docs=true&start_key=["@tartempion",{}]&end_key=["@tartempion"]&descending=true)
