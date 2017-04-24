@@ -1,53 +1,16 @@
-Avant de commencer
-------------------
+Quelque chose a changé sur le Web en 2004 quand Google a lancé Gmail : le délai entre les actions de l'utilisateur et la réaction de l'interface, inhérent aux applications Web, semblait avoir disparu. La raison en est que les actions de l'utilisateur ne déclenchent plus le chargement d'une nouvelle page, mais le chargement asynchrone de données structurées (en XML ou dans un autre format comme JSON), et, une fois les données récupérées, la mise à jour ciblée des parties affectées de l'interface en HTML. 
+Bien que les composants technologiques n'étaient pas nouveaux, leur combinaison l'était, rendue possible grâce à la fin de la "guerre des navigateurs".
+C'est cette "[nouvelle approche pour les applications Web](http://adaptivepath.org/ideas/ajax-new-approach-web-applications/)" qui a été baptisée "Ajax" en 2005.
 
-1. Vérifiez que `couchapp` est disponible en ligne de commande.
+Dans ce TP, on utilisera "React" un framework conçu par Facebook pour simplifier le développement de ce type d'applications.
+Les requêtes à notre API seront lancées à l'aide de la méthode `[ajax](http://api.jquery.com/jQuery.ajax/)` de la bibliothèque de programmation "jQuery".
 
-2. Récupérez le code permettant de gérer les départs à l'étranger :
+# Préparation du TP
 
-        couchapp clone http://couchdb.test.hypertopic.org/abroad/_design/student
+   git clone https://github.com/benel/TP-CouchDB.git
+   cd TP-CouchDB/api
+   couchapp push
+   cd ../app
+   npm install
+   npm start
 
-3. Examinez le dossier correspondant créé sur votre disque dur : repérez d'abord les vues créées la dernière fois, puis l'endroit où on définit les paramètres avec lesquelles elles seront appelées (une fois que vous avez trouvé le fichier, étudiez le sous une [forme plus lisible](https://gist.github.com/benel/5361996)), enfin repérez la manière dont sont mises en forme les vues.
-
-4. Éditez le fichier `_id` et remplacez `student` par votre nom.
-
-5. Éditez le fichier `.couchapprc` avec le contenu qui suit en remplaçant LOGIN et PASSWORD par ceux qui vous ont été donnés :
-
-    ```javascript
-    {
-      "env": {
-        "default": {
-           "db":"http://couchdb.test.hypertopic.org/abroad"
-        }
-      }
-    }
-    ```
-
-6. Publiez votre site :
-
-        couchapp push
-
-7. Dans la configuration de CouchDB, définissez un serveur virtuel (`vhosts`) pour `VOTRENOM.couchdb.test.hypertopic.org` avec redirection vers `/abroad/_design/VOTRENOM/_rewrite/`. Testez votre nouveau serveur virtuel.
-
-Paramétrage à la volée d'une URL
---------------------------------
-
-Pour l'instant, dans la page des cours validés, la carte indique l'UTT et l'UTC au lieu d'indiquer les universités d'accueil. 
-
-1. Dans `templates/universities.html`, en vous inspirant de la manière dont est générée la liste des universités, générez une carte qui contienne un marqueur pour chaque université d'accueil.
-
-2. Le code que vous venez de développer est-il exécuté du côté du client ou du côté du serveur ?
-
-Envoi d'une requête Ajax
--------------------------
-
-Pour l'instant, dans la page d'une convention d'études, le bouton "enregistrer" n'a aucun effet.
-
-1. Dans `templates/agreement.html`, remplacez la fenêtre de dialogue par une requête REST permettant de mettre à jour la convention d'étude dans la base de données. Vous utiliserez jQuery pour récupérer les données nécessaires [dans le formulaire](https://api.jquery.com/serializeArray/) et [envoyer la requête](http://api.jquery.com/jQuery.ajax/). 
-
-2. Le code que vous venez de développer est-il exécuté du côté du client ou du côté du serveur ?
-
-Mise à disposition d'une API
-----------------------------
-
-Pour faciliter l'intégration de votre service, offrez une représentation en JSON de vos ressources en plus de la représentation en HTML. Vous utiliserez la fonction [`provides`](http://couchdb.readthedocs.org/en/latest/query-server/javascript.html#provides) de CouchDB.
