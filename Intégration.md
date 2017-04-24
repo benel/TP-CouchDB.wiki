@@ -11,7 +11,7 @@ Les requêtes à notre API seront lancées à l'aide de la méthode [`ajax`](htt
 - Dans un terminal, tapez : 
 ```shell
 cd Desktop
-git clone https://github.com/benel/TP-CouchDB.git
+git clone --branch TP3 https://github.com/benel/TP-CouchDB.git
 cd TP-CouchDB/api
 couchapp push
 cd ../app
