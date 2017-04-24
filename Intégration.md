@@ -3,7 +3,7 @@ Bien que les composants technologiques n'étaient pas nouveaux, leur combinaison
 C'est cette "[nouvelle approche pour les applications Web](http://adaptivepath.org/ideas/ajax-new-approach-web-applications/)" qui a été baptisée "Ajax" en 2005.
 
 Dans ce TP, on utilisera "React" un framework conçu par Facebook pour simplifier le développement de ce type d'applications.
-Les requêtes à notre API seront lancées à l'aide de la méthode `[ajax](http://api.jquery.com/jQuery.ajax/)` de la bibliothèque de programmation "jQuery".
+Les requêtes à notre API seront lancées à l'aide de la méthode [`ajax`](http://api.jquery.com/jQuery.ajax/) de la bibliothèque de programmation "jQuery".
 
 # Préparation du TP
 
