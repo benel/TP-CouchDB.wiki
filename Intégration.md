@@ -7,10 +7,11 @@ Les requêtes à notre API seront lancées à l'aide de la méthode [`ajax`](htt
 
 # Préparation du TP
 
-   git clone https://github.com/benel/TP-CouchDB.git
-   cd TP-CouchDB/api
-   couchapp push
-   cd ../app
-   npm install
-   npm start
-
+```shell
+git clone https://github.com/benel/TP-CouchDB.git
+cd TP-CouchDB/api
+couchapp push
+cd ../app
+npm install
+npm start
+```
