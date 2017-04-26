@@ -47,3 +47,14 @@ npm start
 - Essayez de créer un tweet. Plusieurs fois? Que se passe-t-il ?
 - Ou se trouve la méthode sensée gérant cette création. Que manque-t-il ?
 - Corrigez le code en conséquence. Indices : retrouvez la forme des requêtes, URI, entêtes et corps utilisés lors du premier TP, consultez la documentation de la méthode [`jQuery.ajax()`](http://api.jquery.com/jquery.ajax/) pour trouver le nom des paramètres correspondant.
+
+# Récupération de données avec Ajax sur un service tiers
+
+Nous voudrions incorporer à la page correspondant à un hashtag, les tweets issus de Twitter comportant ce même hashtag.
+
+- Consultez l'[introduction de la documentation de l'API REST de Twitter](https://dev.twitter.com/rest/public). Quelles sont les deux contraintes qui vont rendre plus difficile l'intégration de ce service par rapport à notre propre service ? Quelles solutions proposez-vous ?
+- Créez vous un compte (si vous n'en avez pas) ainsi qu'une application de test pour obtenir une clef et un secret.
+- Cherchez dans [le catalogue des packages Node.js](https://www.npmjs.com), un proxy vers Twitter (`twitter-proxy`). Installez-le.
+- Configurez le avec votre clef et votre secret et lancez le proxy.
+- Consultez la [documentation de l'API de recherche](https://dev.twitter.com/rest/public/search) pour trouver l'URI correspondant au hashtag `#Presidentielle2017`. Et interrogez en conséquence votre proxy (avec RESTClient pour avoir la coloration syntaxique). Analysez le format et repérez l'emplacement des informations correspondant à votre propre API.
+- Modifiez votre application pour qu'elle interroge non seulement votre propre API mais aussi le proxy. Attention à ne pas dépasser la fréquence des requêtes autorisée.
