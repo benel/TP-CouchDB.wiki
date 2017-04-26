@@ -26,6 +26,7 @@ npm install
 npm start
 ```
 
+- Dans la console Web de CouchDB, changez le paramètre d'activation de CORS. Qu'est-ce qui change dans votre application, pourquoi ? Rétablissez les paramètres permettant à votre application de fonctionner.
 - Testez l'application, notez ce qui est à corriger pour que le système corresponde au comportement attendu.
 
 # Récupération de données avec Ajax
@@ -39,8 +40,6 @@ npm start
 - Corrigez en conséquence une à deux lignes de `App.js` afin d'avoir à la fois les trois types d'affichage qui fonctionnent (tous les tweets, tweets concernant un hashtag, tweets concernant un utilisateur). Indice : repérez dans les autres parties du code comment, dans React.js, on récupère les paramètres de création d'un composant.
 
 - Observez dans votre navigateur, les requêtes Ajax (`XHR` pour `XmlHttpRequest`). Est-ce surprenant ?
-
-- Dans la console Web de CouchDB, changez le paramètre d'activation de CORS. Qu'est-ce qui change dans votre application, pourquoi ? Rétablissez les paramètres permettant à votre application de fonctionner.
 
 # Modification de données avec Ajax
 
