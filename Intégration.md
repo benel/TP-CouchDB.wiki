@@ -31,10 +31,10 @@ npm start
 # Récupération de données avec Ajax
 
 - Que se passe-il lorsque vous cliquez sur un utilisateur, une mention ou un hashtag ?
+- Observez dans votre navigateur les requêtes Ajax (`XHR` pour `XmlHttpRequest`). En quoi est-ce cohérent avec le problème découvert plus haut ?
 - Consultez [les "routes" de votre application](https://github.com/benel/TP-CouchDB/blob/TP3/app/src/index.js). Quel rapport y a-t-il entre les routes de votre application et celles de votre API ?
 - À quel endroit du code, la requête Ajax est-elle lancée ?
 - Corrigez en conséquence une à deux lignes de `App.js` afin d'avoir à la fois les trois types d'affichage qui fonctionnent (tous les tweets, tweets concernant un hashtag, tweets concernant un utilisateur). Indice : repérez dans les autres parties du code comment, dans React.js, on récupère les paramètres de création d'un composant.
-- Observez dans votre navigateur les requêtes Ajax (`XHR` pour `XmlHttpRequest`). Est-ce surprenant ?
 
 # Modification de données avec Ajax
 
