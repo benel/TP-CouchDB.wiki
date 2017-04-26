@@ -26,20 +26,15 @@ npm install
 npm start
 ```
 
-- Dans la console Web de CouchDB, changez le paramètre d'activation de CORS. Qu'est-ce qui change dans votre application, pourquoi ? Rétablissez les paramètres permettant à votre application de fonctionner.
-- Testez l'application, notez ce qui est à corriger pour que le système corresponde au comportement attendu.
+- Observez dans votre navigateur les requêtes Ajax (`XHR` pour `XmlHttpRequest`). Dans la console Web de CouchDB, changez le paramètre d'activation de CORS. Qu'est-ce qui change dans votre application ? Pourquoi ? Rétablissez les paramètres permettant à votre application de fonctionner.
 
 # Récupération de données avec Ajax
 
 - Que se passe-il lorsque vous cliquez sur un utilisateur, une mention ou un hashtag ?
-
 - Consultez [les "routes" de votre application](https://github.com/benel/TP-CouchDB/blob/TP3/app/src/index.js). Quel rapport y a-t-il entre les routes de votre application et celles de votre API ?
-
 - À quel endroit du code, la requête Ajax est-elle lancée ?
- 
 - Corrigez en conséquence une à deux lignes de `App.js` afin d'avoir à la fois les trois types d'affichage qui fonctionnent (tous les tweets, tweets concernant un hashtag, tweets concernant un utilisateur). Indice : repérez dans les autres parties du code comment, dans React.js, on récupère les paramètres de création d'un composant.
-
-- Observez dans votre navigateur, les requêtes Ajax (`XHR` pour `XmlHttpRequest`). Est-ce surprenant ?
+- Observez dans votre navigateur les requêtes Ajax (`XHR` pour `XmlHttpRequest`). Est-ce surprenant ?
 
 # Modification de données avec Ajax
 
