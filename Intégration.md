@@ -17,7 +17,7 @@ cd TP-CouchDB/api
 couchapp push
 ```
 
-Pour simplifier l'accès à l'API que vous avez développée la dernière fois, des règles de réécriture ont été définies. Repérez les URI [concernant un hashtag)[https://github.com/benel/TP-CouchDB/commit/04c19460b8d64ee032b37e14a7e887cc098e44b5], [un utilisateur](https://github.com/benel/TP-CouchDB/commit/2a85842473d545257b89eec42d4d24bae4a225ad), [tous les tweets](https://github.com/benel/TP-CouchDB/commit/4e230c9eed18fb4137ff8a93ea608261520635b2). Testez sur votre poste les URI de tous les tweets, du hashtag `#matin` et de l'utilisateur `@tartempion`. 
+Pour simplifier l'accès à l'API que vous avez développée la dernière fois, des règles de réécriture ont été définies. Repérez les URI [concernant un hashtag](https://github.com/benel/TP-CouchDB/commit/04c19460b8d64ee032b37e14a7e887cc098e44b5), [un utilisateur](https://github.com/benel/TP-CouchDB/commit/2a85842473d545257b89eec42d4d24bae4a225ad), [tous les tweets](https://github.com/benel/TP-CouchDB/commit/4e230c9eed18fb4137ff8a93ea608261520635b2). Testez sur votre poste les URI de tous les tweets, du hashtag `#matin` et de l'utilisateur `@tartempion`. 
 
 - Dans un terminal, tapez : 
 ```shell
