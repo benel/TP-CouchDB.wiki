@@ -14,7 +14,7 @@ npm install
 TODO : 
 
 - proxy 
-  - ldapjs
+  - ldap-express-auth-middleware (ou express-cached-ldap)
   - express
   - express-basic-auth (ou express-authentication-basic)
 - poller
