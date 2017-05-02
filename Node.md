@@ -16,6 +16,7 @@ TODO :
 - proxy 
   - ldapjs
   - express
+  - http-auth ou basic-auth?
 - poller
   - follow
   - emailjs
