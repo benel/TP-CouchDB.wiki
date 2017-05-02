@@ -1,7 +1,24 @@
-* Vérifiez que `node` est disponible en ligne de commande.
-* Installez dans votre dossier de travail les bibliothèques qui nous seront nécessaires :
+Préparation du TP
+-----------------
 
-        npm install follow emailjs ldapjs express
+- Sur votre bureau, supprimez le dossier `TP-CouchDB` s'il existe.
+- Lancez CouchDB.
+- Dans un terminal, tapez : 
+```shell
+cd Desktop
+git clone --branch TP4 https://github.com/benel/TP-CouchDB.git
+cd TP-CouchDB/proxy
+npm install
+```
+
+TODO : 
+
+- proxy 
+  - ldapjs
+  - express
+- poller
+  - follow
+  - emailjs
 
 Mandataire d'authentification (LDAP)
 ------------------------------------
