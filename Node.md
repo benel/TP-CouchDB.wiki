@@ -3,8 +3,8 @@ Préparation du TP
 
 - Lancez CouchDB.
 
-Mandataire d'authentification (LDAP)
-------------------------------------
+Mandataire d'authentification (par LDAP)
+----------------------------------------
 
 1. Dans un terminal, tapez les commandes suivantes : 
 ```shell
