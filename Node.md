@@ -42,7 +42,7 @@ app.use(proxy('cuicui.local:15984'));
 7. Comment appelle-t-on les objets qui sont en paramètres de la fonction `use` d'ExpressJS ? Où doit-on placer ces appels à cette fonction ? avant ou après `listen` ?
 8. D'après la documentation d'`express-http-proxy` à quoi sert celui-ci ? Quelle autre partie du proxy venez-vous de créer ? 
 9. Dans les paramètres utilisés dans le constructeur, qu'est-ce qui montre qu'on est dans un "reverse proxy" et non un proxy classique ?
-9. Cherchez les appels à la fonction `pipe` dans le code du middleware. Qu'est-ce que cela vous apprend sur son fonctionnement ?
+9. Cherchez les appels à la fonction `pipe` dans le code du [middleware](https://www.npmjs.com/package/express-http-proxy). Qu'est-ce que cela vous apprend sur son fonctionnement ?
 10. Testez le code saisi.
 11. Tapez la commande suivante : 
 ```shell
