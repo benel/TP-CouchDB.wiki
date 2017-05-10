@@ -3,16 +3,6 @@ Préparation du TP
 
 - Lancez CouchDB.
 
-TODO : 
-
-- proxy 
-  - ldap-express-auth-middleware (ou express-cached-ldap)
-  - express
-  - express-basic-auth (ou express-authentication-basic)
-- poller
-  - follow
-  - emailjs
-
 Mandataire d'authentification (LDAP)
 ------------------------------------
 
