@@ -105,5 +105,6 @@ Adaptateur (inversé) vers SMTP
 ------------------------------
 
 * Consultez (rapidement) la documentation de CouchDB sur les [notifications de mise à jour](http://guide.couchdb.org/editions/1/fr/notifications.html). Quel est l'intérêt de cette technique vue en cours ?
-* À l'aide de la bibliothèque [follow](https://github.com/iriscouch/follow/blob/master/README.md), écrivez avec Node.js un petit client qui scrutera les modifications de votre logiciel de gestion des départs à l'étranger. 
-* À l'aide de la bibliothèque [emailjs](https://github.com/eleith/emailjs/blob/master/Readme.md), modifiez votre client de sorte qu'à chaque modification d'une convention d'étude, il envoie un courriel au responsable de filière correspondant. Vous utiliserez le serveur SMTP de l'UTT.
+* À l'aide de la bibliothèque [follow](https://github.com/iriscouch/follow/blob/master/README.md), écrivez avec Node.js un petit client (appelé `poller`) qui scrutera les modifications de votre API de gestion de tweets. Il ne doit le faire que pour les *nouveaux* tweets. Testez le (en ajoutant des tweets avec la console Web de CouchDB).
+* Modifiez votre "poller" pour qu'il réagisse uniquement lorsque le tweet *mentionne* un utilisateur.
+* À l'aide de la bibliothèque [emailjs](https://github.com/eleith/emailjs/blob/master/Readme.md), modifiez votre "poller" de sorte qu'une notification soit envoyée à la personne mentionnée.
