@@ -37,7 +37,7 @@ npm install express-http-proxy --save
 ```javascript
 var proxy = require('express-http-proxy');
 
-app.use(proxy('cuicui.local:15984'));
+app.use(proxy('cuicui.local:5984'));
 ```
 7. Comment appelle-t-on les objets qui sont en paramètres de la fonction `use` d'ExpressJS ? Où doit-on placer ces appels à cette fonction ? avant ou après `listen` ?
 8. D'après la documentation d'`express-http-proxy` à quoi sert celui-ci ? Quelle autre partie du proxy venez-vous de créer ? 
