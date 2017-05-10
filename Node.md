@@ -42,13 +42,13 @@ app.use(proxy('cuicui.local:5984'));
 7. Comment appelle-t-on les objets qui sont en paramètres de la fonction `use` d'ExpressJS ? Où doit-on placer ces appels à cette fonction ? avant ou après `listen` ?
 8. D'après la documentation d'`express-http-proxy` à quoi sert celui-ci ? Quelle autre partie du proxy venez-vous de créer ? 
 9. Dans les paramètres utilisés dans le constructeur, qu'est-ce qui montre qu'on est dans un "reverse proxy" et non un proxy classique ?
-9. Cherchez les appels à la fonction `pipe` dans le code du [middleware](https://www.npmjs.com/package/express-http-proxy). Qu'est-ce que cela vous apprend sur son fonctionnement ?
-10. Testez le code saisi.
-11. Tapez la commande suivante : 
+10. Cherchez les appels à la fonction `pipe` dans le code du [middleware](https://www.npmjs.com/package/express-http-proxy). Qu'est-ce que cela vous apprend sur son fonctionnement ?
+11. Testez le code saisi.
+12. Tapez la commande suivante : 
 ```shell
 npm install express-basic-auth --save
 ```
-12. Ajoutez au fichier précédent les commandes suivantes : 
+13. Ajoutez au fichier précédent les commandes suivantes : 
 ```javascript
 var basicAuth = require('express-basic-auth');
 
@@ -57,21 +57,21 @@ app.use(basicAuth({
   users:{'alice':'lapinblanc'}
 }));
 ```
-13. À quoi sert d'après vous ce code ? À quel endroit précis doit avoir lieu l'appel de ce "middleware" ?
-17. Testez le code ci-dessus ? À votre avis, qui envoie cette erreur 401 ? Que devrait-on ajouter à votre chaîne de traitement ?
-18. Ajoutez à votre fichier : 
+14. À quoi sert d'après vous ce code ? À quel endroit précis doit avoir lieu l'appel de ce "middleware" ?
+15. Testez le code ci-dessus ? À votre avis, qui envoie cette erreur 401 ? Que devrait-on ajouter à votre chaîne de traitement ?
+16. Ajoutez à votre fichier : 
 ```javascript
 app.use(function(request, response, next) {
   delete request.headers.authorization;
   next();
 });
 ```
-19. Que venez-vous de créer ? Que fait-il ?
-14. Tapez la commande suivante : 
+17. Que venez-vous de créer ? Que fait-il ?
+18. Tapez la commande suivante : 
 ```shell
 npm install ldapauth-fork --save
 ```
-15. Dans le fichier, ajoutez : 
+19. Dans le fichier, ajoutez : 
 ```shell
 var Ldap = require('ldapauth-fork');
 
@@ -81,7 +81,7 @@ var directory = new Ldap({
   searchFilter: '(uid={{username}})'
 });
 ```
-16. Dans le fichier, en vous basant sur la documentation d'`express-basic-auth` trouvez à la place de quoi il faut mettre : 
+20. Dans le fichier, en vous basant sur la documentation d'`express-basic-auth` trouvez à la place de quoi il faut mettre : 
 ```javascript
   authorizeAsync: true,  
   authorizer: function(username, password, callback) {
@@ -90,7 +90,7 @@ var directory = new Ldap({
     });
   }
 ```
-20. Si on s'intéresse maintenant à votre programme dans son ensemble, que fait-il ? Testez-le.
+21. Si on s'intéresse maintenant à votre programme dans son ensemble, que fait-il ? Testez-le.
 
 Adaptateur (inversé) vers SMTP
 ------------------------------
