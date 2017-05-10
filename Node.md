@@ -57,7 +57,16 @@ app.use(basicAuth({
   users:{'alice':'lapinblanc'}
 }));
 ```
-13. À quoi sert d'après vous ce code ? À quel endroit précis doit avoir lieu l'appel de ce "middleware" ? Testez le ?
+13. À quoi sert d'après vous ce code ? À quel endroit précis doit avoir lieu l'appel de ce "middleware" ?
+17. Testez le code ci-dessus ? À votre avis, qui envoie cette erreur 401 ? Que devrait-on ajouter à votre chaîne de traitement ?
+18. Ajoutez à votre fichier : 
+```javascript
+app.use(function(request, response, next) {
+  delete request.headers.authorization;
+  next();
+});
+```
+19. Que venez-vous de créer ? Que fait-il ?
 14. Tapez la commande suivante : 
 ```shell
 npm install ldapauth-fork --save
@@ -81,15 +90,6 @@ var directory = new Ldap({
     });
   }
 ```
-17. Testez le code ci-dessus ? À votre avis, qui envoie cette erreur 401 ? Que devrait-on ajouter à votre chaîne de traitement ?
-18. Ajoutez à votre fichier : 
-```javascript
-app.use(function(request, response, next) {
-  delete request.headers.authorization;
-  next();
-});
-```
-19. Que venez-vous de créer ? Que fait-il ?
 20. Si on s'intéresse maintenant à votre programme dans son ensemble, que fait-il ? Testez-le.
 
 Adaptateur (inversé) vers SMTP
