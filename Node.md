@@ -1,15 +1,7 @@
 Préparation du TP
 -----------------
 
-- Sur votre bureau, supprimez le dossier `TP-CouchDB` s'il existe.
 - Lancez CouchDB.
-- Dans un terminal, tapez : 
-```shell
-cd Desktop
-git clone --branch TP4 https://github.com/benel/TP-CouchDB.git
-cd TP-CouchDB/proxy
-npm install
-```
 
 TODO : 
 
@@ -24,79 +16,90 @@ TODO :
 Mandataire d'authentification (LDAP)
 ------------------------------------
 
-* Étudiez le code Node.js d'un [proxy HTTP](http://www.catonmat.net/c/41023). Pour vous aider à comprendre son fonctionnement, changez le nom des variables en `requestIn`, `requestOut`, `responseIn` et `responseOut`. Expliquez pourquoi et comment le "streaming" est utilisé. 
-* Inspirez vous de ce code pour écrire un reverse proxy capable de déléguer toutes les requêtes de `http://localhost:8080/{chemin}` vers ` http://couchdb.test.hypertopic.org/abroad/_design/{votreNom}/_rewrite/{chemin}`.
-* Étudiez le code suivant:
-
+1. Dans un terminal, tapez les commandes suivantes : 
+```shell
+cd Desktop/TP-CouchDB
+mkdir proxy
+cd proxy
+touch server.js
+npm init
+```
+2. Répondez aux questions. Puis tapez la commande suivante : 
+```shell
+npm install express --save
+```
+3. Éditez le fichier `TP-CouchDB/server.js` : 
 ```javascript
-var http = require('http');
-var ldap = require('ldapjs');
 var app = require('express')();
 
-var configuration = {
-  port: 8080,
-  upstreamHost: 'localhost',
-  upstreamPort: 5984,
-  upstreamPath: '/abroad/_design/student/_rewrite',
-  ldapUrl: 'ldap://ldap.hypertopic.org',
-  ldapId: 'cn', 
-  ldapBase: 'dc=hypertopic,dc=org' 
-};
+var port = 8080;
 
-/**
- * @implement Express middleware.
- */
-function parseHttpCredentials(request, response, next) {
-  var authorization = request.headers.authorization;
-  if (authorization) {
-    var token = authorization.split(" ");
-    if (token[0]=='Basic' && token.length>1) {
-      var credentials = new Buffer(token[1], 'base64').toString().split(':');
-      request.auth = {
-        login: credentials[0],
-        password: credentials.length>1 ? credentials[1] : ""
-      };
-    }
-    next();
-  } else {
-    response.setHeader('WWW-Authenticate', 'Basic realm=Authorization Required');
-    response.sendStatus(401);
-  }
-}
-
-/**
- * @implement Express middleware.
- */
-function checkAuthenticationOnLDAP(request, response, next) {
-  var auth = request.auth;
-  var directory = ldap.createClient({url: configuration.ldapUrl});
-  var ldapDn = configuration.ldapId + '=' + auth.login + ',' + configuration.ldapBase;
-  directory.bind(ldapDn, auth.password, function(err) {
-    if (err) {
-      response.setHeader('WWW-Authenticate', 'Basic realm=Authorization Required');
-      response.sendStatus(401);
-    } else {
-      directory.unbind();
-      next();
-    }
-  });
-}
-
-/**
- * @implement Express middleware.
- */
-function proxy(requestIn, responseOut, next) {
-  responseOut.send('À vous de le faire...');
-}
-
-app.all('*', proxy);
-
-app.listen(configuration.port, function() {
-  console.log('Server running port ' + configuration.port);
+app.listen(port, function() {
+  console.log(`Test it on http://cuicui.local:${port}`);
 });
 ```
-* Documentez chaque middleware. Implémentez le proxy en vous basant sur ce que vous avez fait plus haut.
-* Modifiez ce code pour que seuls les étudiants et personnels de l'UTT puissent faire des requêtes (pour cela votre reverse proxy se connectera au serveur LDAP de l'UTT). 
+4. D'après sa documentation, à quoi sert le framework `ExpressJS`. Testez le code ci-dessus. Quelle partie du proxy venez-vous de créer ?
+5. Tapez la commande suivante : 
+```shell
+npm install express-http-proxy --save
+```
+6. Ajoutez au fichier précédent les commandes suivantes : 
+```javascript
+var proxy = require('express-http-proxy');
+
+app.use(proxy('cuicui.local:15984'));
+```
+7. Comment appelle-t-on les objets qui sont en paramètres de la fonction `use` d'ExpressJS ? Où doit-on placer ces appels à cette fonction ? avant ou après `listen` ?
+8. D'après la documentation d'`express-http-proxy` à quoi sert celui-ci ? Quelle autre partie du proxy venez-vous de créer ? 
+9. Dans les paramètres utilisés dans le constructeur, qu'est-ce qui montre qu'on est dans un "reverse proxy" et non un proxy classique ?
+10. Testez le code saisi.
+11. Tapez la commande suivante : 
+```shell
+npm install express-basic-auth --save
+```
+12. Ajoutez au fichier précédent les commandes suivantes : 
+```javascript
+var basicAuth = require('express-basic-auth');
+
+app.use(basicAuth({
+  challenge: true,
+  users:{'alice':'lapinblanc'}
+}));
+```
+13. À quoi sert d'après vous ce code ? À quel endroit précis doit avoir lieu l'appel de ce "middleware" ? Testez le ?
+14. Tapez la commande suivante : 
+```shell
+npm install ldapauth-fork --save
+```
+15. Dans le fichier, ajoutez : 
+```shell
+var Ldap = require('ldapauth-fork');
+
+var directory = new Ldap({
+  url: 'ldap://ldap.utt.fr',
+  searchBase: 'ou=People,dc=utt,dc=fr',
+  searchFilter: '(uid={{username}})'
+});
+```
+16. Dans le fichier, en vous basant sur la documentation d'`express-basic-auth` trouvez à la place de quoi il faut mettre : 
+```javascript
+  authorizeAsync: true,  
+  authorizer: function(username, password, callback) {
+    directory.authenticate(username, password, function(err, user) {
+      return callback(null, !!user);
+    });
+  }
+```
+17. Testez le code ci-dessus ? À votre avis, qui envoie cette erreur 401 ? Que devrait-on ajouter à votre chaîne de traitement ?
+18. Ajoutez à votre fichier : 
+```javascript
+app.use(function(request, response, next) {
+  delete request.headers.authorization;
+  next();
+});
+```
+19. Que venez-vous de créer ? Que fait-il ?
+20. Si on s'intéresse maintenant à votre programme dans son ensemble, que fait-il ? Testez-le.
 
 Adaptateur (inversé) vers SMTP
 ------------------------------
