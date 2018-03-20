@@ -1,3 +1,10 @@
+## Pré-requis
+
+- git
+- CouchDB
+- couchapp
+- Configuration d'un alias à localhost dans le fichier `/etc/hosts`
+
 ## HTTP : Un protocole générique
 
 L'architecture REST (transfert d'états de représentations) avec ses opérations de création, lecture, mise à jour et suppression est particulièrement adaptée à la gestion de données. Aussi, certaines bases de données dites "NoSQL" (on devrait plutôt dire "post-relationnelles"), l'ont adoptée pour la conception de leur API. C'est le cas de CouchDB, projet de la Fondation Apache. 
