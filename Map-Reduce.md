@@ -1,5 +1,10 @@
 Le patron de conception Map/Reduce, en décomposant un traitement synthétique en petits traitements faciles à mettre en cache, est particulièrement adapté à la gestion de données modifiées au fil de l'eau par un grand nombre de clients.
 
+## Pré-requis (si vous utilisez vos propres machines)
+
+- [Python couchapp script](https://couchapp.readthedocs.io/en/latest/intro/what-is-couchapp.html#installing-couchapp-py)
+- [CouchDB](http://couchdb.apache.org)
+
 ## Préparation du TP
 
 L'interface utilisateur de CouchdDB se trouve à l'adresse <http://127.0.0.1:5984/_utils>.
