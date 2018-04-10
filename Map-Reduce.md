@@ -2,8 +2,8 @@ Le patron de conception Map/Reduce, en décomposant un traitement synthétique e
 
 ## Pré-requis (si vous utilisez vos propres machines)
 
-- [Python couchapp script](https://couchapp.readthedocs.io/en/latest/intro/what-is-couchapp.html#installing-couchapp-py)
 - [CouchDB](http://couchdb.apache.org)
+- [couchapp](https://couchapp.readthedocs.io/en/latest/couchapp/install.html), un script permettant notamment de publier son code dans CouchDB
 
 ## Préparation du TP
 
