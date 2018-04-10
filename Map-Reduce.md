@@ -18,8 +18,9 @@ git clone --branch TP2 https://github.com/benel/TP-CouchDB.git
 cd TP-CouchDB
 couchapp push
 ```
-- Dans l'interface utilisateur de CouchDB, listez tous les documents. Observez également le résultat brut de l'API, comment s'appelle cette vue par défaut ? Comment est-elle triée ?
-- Dans l'interface utilisateur de CouchDB, trouvez l'option qui permet de voir le contenu des documents. Observez également le résultat brut de l'API, comment s'appelle cette option ?
+- Dans l'interface utilisateur de CouchDB, listez tous les documents. À quoi correspond le premier document ? Par la suite, ne vous intéressez qu'aux autres documents. 
+- Observez également le résultat brut de l'API (et son URI), comment s'appelle apparemment cette vue par défaut ? Comment est-elle triée ?
+- Dans l'interface utilisateur de CouchDB, trouvez l'option qui permet de voir le contenu des documents. Observez également le résultat brut de l'API (et son URI), comment s'appelle cette option ?
 - Repérez dans les résultats les noms et la structure des différents attributs.
 
 ## Trier pour sélectionner
