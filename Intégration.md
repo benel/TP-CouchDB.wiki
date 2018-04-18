@@ -39,7 +39,7 @@ npm start
 # Modification de données avec Ajax
 
 - Essayez de créer un tweet. Plusieurs fois? Que se passe-t-il ?
-- Ou se trouve la méthode censée gérant cette création. Que manque-t-il ?
+- Où se trouve la méthode censée gérer cette création. Que manque-t-il ?
 - Corrigez le code en conséquence. Indices : retrouvez la forme des requêtes, URI, entêtes et corps utilisés lors du premier TP, consultez la documentation de la méthode [`jQuery.ajax()`](http://api.jquery.com/jquery.ajax/) pour trouver le nom des paramètres correspondant.
 
 # Récupération de données avec Ajax sur un service tiers
