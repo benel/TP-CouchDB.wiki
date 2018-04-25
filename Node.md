@@ -18,7 +18,7 @@ npm init
 ```shell
 npm install express --save
 ```
-3. Éditez le fichier `TP-CouchDB/server.js` : 
+3. Éditez le fichier `proxy/server.js` : 
 ```javascript
 var app = require('express')();
 
