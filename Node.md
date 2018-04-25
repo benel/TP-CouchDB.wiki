@@ -58,7 +58,7 @@ app.use(basicAuth({
 }));
 ```
 14. À quoi sert d'après vous ce code ? À quel endroit précis doit avoir lieu l'appel de ce "middleware" ?
-15. Testez le code ci-dessus ? À votre avis, qui envoie cette erreur 401 ? Que devrait-on ajouter à votre chaîne de traitement ?
+15. Testez le code ci-dessus avec une authentification fausse, puis avec une authentification correcte. Dans ce dernier cas, à votre avis, qui envoie cette erreur 401 ? Que devrait-on ajouter à votre chaîne de traitement ?
 16. Ajoutez à votre fichier : 
 ```javascript
 app.use(function(request, response, next) {
