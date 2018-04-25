@@ -95,6 +95,16 @@ var directory = new Ldap({
 Adaptateur (inversé) vers SMTP
 ------------------------------
 
+1. Dans un terminal, tapez les commandes suivantes et répondez aux questions qu'il vous pose :
+
+```shell
+cd ~/Desktop/TP-CouchDB
+mkdir poller
+cd poller
+touch poller.js
+npm init
+```
+
 1. Consultez (rapidement) la documentation de CouchDB sur les [notifications de mise à jour](http://guide.couchdb.org/editions/1/fr/notifications.html). Quel est l'intérêt de cette technique vue en cours ?
 2. À l'aide de la bibliothèque [follow](https://github.com/iriscouch/follow/blob/master/README.md), écrivez avec Node.js un petit client (appelé `poller`) qui scrutera les modifications de votre API de gestion de tweets. Il ne doit le faire que pour les *nouveaux* tweets. Testez le (en ajoutant des tweets avec la console Web de CouchDB).
 3. Modifiez votre "poller" pour qu'il réagisse uniquement lorsque le tweet *mentionne* un utilisateur.
