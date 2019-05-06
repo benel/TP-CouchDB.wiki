@@ -28,7 +28,7 @@ app.listen(port, function() {
   console.log(`Test it on http://cuicui.local:${port}`);
 });
 ```
-4. D'après sa documentation, à quoi sert le framework `ExpressJS`. Testez le code ci-dessus. Quelle partie du proxy venez-vous de créer ?
+4. D'après sa documentation, à quoi sert le framework `ExpressJS`. Testez le code ci-dessus. Pourquoi le message d'erreur obtenu est-il une bonne nouvelle ? Quelle partie du proxy venez-vous de créer ?
 5. Tapez la commande suivante : 
 ```shell
 npm install express-http-proxy --save
