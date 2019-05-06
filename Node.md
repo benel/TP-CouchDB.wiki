@@ -20,9 +20,9 @@ npm install express
 ```
 3. Éditez le fichier `server.js` : 
 ```javascript
-let app = require('express')();
+const app = require('express')();
 
-let port = 8080;
+const port = 8080;
 
 app.listen(port, function() {
   console.log(`Test it on http://cuicui.local:${port}`);
@@ -35,7 +35,7 @@ npm install express-http-proxy
 ```
 6. Ajoutez au fichier précédent les commandes suivantes : 
 ```javascript
-let proxy = require('express-http-proxy');
+const proxy = require('express-http-proxy');
 
 app.use(proxy('cuicui.local:5984'));
 ```
@@ -50,7 +50,7 @@ npm install express-basic-auth
 ```
 13. Ajoutez au fichier précédent les commandes suivantes : 
 ```javascript
-let basicAuth = require('express-basic-auth');
+const basicAuth = require('express-basic-auth');
 
 app.use(basicAuth({
   challenge: true,
@@ -73,7 +73,7 @@ npm install ldapauth-fork
 ```
 19. Dans le fichier, ajoutez : 
 ```shell
-let Ldap = require('ldapauth-fork');
+const Ldap = require('ldapauth-fork');
 
 let directory = new Ldap({
   url: 'ldap://ldap.utt.fr',
