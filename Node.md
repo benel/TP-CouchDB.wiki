@@ -1,14 +1,22 @@
 Préparation du TP
 -----------------
 
+- S'il y a un dossier sur le bureau nommé "TP-CouchDB", supprimez le.
 - Lancez CouchDB.
+-  Dans un terminal, tapez :
+```shell
+cd ~/Desktop
+git clone https://github.com/benel/TP-CouchDB.git
+cd TP-CouchDB/api
+couchapp push
+```
 
 Mandataire d'authentification (par LDAP)
 ----------------------------------------
 
 1. Dans un terminal, tapez les commandes suivantes : 
 ```shell
-cd Desktop/TP-CouchDB
+cd ~/Desktop/TP-CouchDB
 mkdir proxy
 cd proxy
 touch server.js
