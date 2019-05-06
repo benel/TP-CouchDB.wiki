@@ -1,15 +1,7 @@
 Préparation du TP
 -----------------
 
-- S'il y a un dossier sur le bureau nommé "TP-CouchDB", supprimez le.
 - Lancez CouchDB.
--  Dans un terminal, tapez :
-```shell
-cd ~/Desktop
-git clone https://github.com/benel/TP-CouchDB.git
-cd TP-CouchDB/api
-couchapp push
-```
 
 Mandataire d'authentification (par LDAP)
 ----------------------------------------
@@ -114,6 +106,6 @@ npm init
 ```
 
 2. Consultez (rapidement) la documentation de CouchDB sur les [notifications de mise à jour](http://guide.couchdb.org/editions/1/fr/notifications.html). Quel est l'intérêt de cette technique vue en cours ?
-3. À l'aide de la bibliothèque [follow](https://www.npmjs.com/package/follow), écrivez avec Node.js un petit client (appelé `poller`) qui scrutera les modifications de votre API de gestion de tweets. Il ne doit le faire que pour les *nouveaux* tweets. Testez le (en ajoutant des tweets avec la console Web de CouchDB).
+3. À l'aide de la bibliothèque [follow](https://www.npmjs.com/package/follow), écrivez avec Node.js un petit client (appelé `poller`) qui scrutera les modifications de votre base de tweets. Il ne doit le faire que pour les *nouveaux* tweets. Testez le (en ajoutant des tweets avec la console Web de CouchDB).
 4. Modifiez votre "poller" pour qu'il réagisse uniquement lorsque le tweet *mentionne* un utilisateur.
 5. À l'aide de la bibliothèque [emailjs](https://www.npmjs.com/package/emailjs), modifiez votre "poller" de sorte qu'une notification soit envoyée à la personne mentionnée.
