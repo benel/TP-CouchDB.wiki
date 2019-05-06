@@ -8,7 +8,7 @@ Mandataire d'authentification (par LDAP)
 
 1. Dans un terminal, tapez les commandes suivantes : 
 ```shell
-cd ~/Desktop/TP-CouchDB
+cd Desktop/TP-CouchDB
 mkdir proxy
 cd proxy
 touch server.js
