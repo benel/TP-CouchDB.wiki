@@ -66,7 +66,7 @@ app.use(function(request, response, next) {
   next();
 });
 ```
-17. Que venez-vous de créer ? Que fait-il ?
+17. Que venez-vous de créer ? Que fait-il ? À quel endroit faut-il le placer ?
 18. Tapez la commande suivante : 
 ```shell
 npm install ldapauth-fork
