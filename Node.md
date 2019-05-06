@@ -31,7 +31,7 @@ app.listen(port, function() {
 4. D'après sa documentation, à quoi sert le framework `ExpressJS`. Testez le code ci-dessus. Pourquoi le message d'erreur obtenu est-il une bonne nouvelle ? Quelle partie du proxy venez-vous de créer ?
 5. Tapez la commande suivante : 
 ```shell
-npm install express-http-proxy --save
+npm install express-http-proxy
 ```
 6. Ajoutez au fichier précédent les commandes suivantes : 
 ```javascript
@@ -46,7 +46,7 @@ app.use(proxy('cuicui.local:5984'));
 11. Testez le code saisi.
 12. Tapez la commande suivante : 
 ```shell
-npm install express-basic-auth --save
+npm install express-basic-auth
 ```
 13. Ajoutez au fichier précédent les commandes suivantes : 
 ```javascript
@@ -69,7 +69,7 @@ app.use(function(request, response, next) {
 17. Que venez-vous de créer ? Que fait-il ?
 18. Tapez la commande suivante : 
 ```shell
-npm install ldapauth-fork --save
+npm install ldapauth-fork
 ```
 19. Dans le fichier, ajoutez : 
 ```shell
