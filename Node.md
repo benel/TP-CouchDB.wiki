@@ -16,9 +16,9 @@ npm init
 ```
 2. Répondez aux questions. Puis tapez la commande suivante : 
 ```shell
-npm install express --save
+npm install express
 ```
-3. Éditez le fichier `proxy/server.js` : 
+3. Éditez le fichier `server.js` : 
 ```javascript
 var app = require('express')();
 
