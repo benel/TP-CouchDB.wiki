@@ -2,7 +2,7 @@ Le patron de conception Map/Reduce, en décomposant un traitement synthétique e
 
 ## Pré-requis (si vous utilisez vos propres machines)
 
-- CouchDB (doit être lancé sur le port 5984).
+- CouchDB (doit tourner sur le port 5984).
 
 ## Préparation du TP
 
