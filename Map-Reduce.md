@@ -18,10 +18,10 @@ Le patron de conception Map/Reduce, en décomposant un traitement synthétique e
 
 ### par utilisateur
 
-- Dans un nouveau design document nommé `app2`, créez une vue nommée `by_user` triant les tweets par auteur. Attention : inutile d'émettre une valeur. Vérifiez le résultat (en mode `metadata`).
-- En utilisant les options de requête, faites une sélection sur un des utilisateurs. Observez également le résultat brut (et l'URI correspondante) de l'API. Comment s'appellent ces paramètres ?
+- Dans un nouveau design document nommé `app2`, créez une vue nommée `by_user` triant les tweets par auteur. Attention : inutile d'émettre une valeur. Vérifiez le résultat (en mode `metadata`) avec l'option `include_docs`.
+- En utilisant les options de requête, faites une sélection sur un des utilisateurs. En choisissant `JSON`, observez également le résultat brut et l'URI correspondante de l'API.
 
-[[TEST](http://127.0.0.1:5984/cuicui/_design/app2/_view/by_user?include_docs=true&start_key="tartempion"&end_key="tartempion") | [CORRECTION](https://github.com/benel/TP-CouchDB/commit/057f7dcf9595a4e39408e61b4cd698ecf24f8ce7)]
+[[CORRECTION](https://github.com/benel/TP-CouchDB/commit/057f7dcf9595a4e39408e61b4cd698ecf24f8ce7)]
 
 ### par hashtag
 
