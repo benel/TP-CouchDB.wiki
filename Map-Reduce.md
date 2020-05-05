@@ -10,7 +10,7 @@ Le patron de conception Map/Reduce, en décomposant un traitement synthétique e
 - http://192.168.99.100:5984/_utils (si vous êtes sous Windows Famille),
 - http://127.0.0.1:5984/_utils (dans tous les autres cas).
 
-2. Faites une réplication de la base de données distante <https://ca644497-bc40-4f8d-8125-bec7f71d8875-bluemix.cloudant.com/cuicui>, la nouvelle base de données s'appellera `cuicui`.
+2. Faites une réplication de la base de données distante `https://ca644497-bc40-4f8d-8125-bec7f71d8875-bluemix.cloudant.com/cuicui`, la nouvelle base de données s'appellera `cuicui`.
 
 3. Listez les documents. À quoi correspond le premier document ? Par la suite, ne vous intéressez qu'aux autres documents (les "gazouillis" de notre application). Repérez dans les résultats les noms et la structure des différents attributs, vous en aurez besoin pour la suite.
 
