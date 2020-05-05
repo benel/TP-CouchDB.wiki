@@ -2,26 +2,17 @@ Le patron de conception Map/Reduce, en décomposant un traitement synthétique e
 
 ## Pré-requis (si vous utilisez vos propres machines)
 
-- [CouchDB](http://couchdb.apache.org)
-- [couchapp](https://couchapp.readthedocs.io/en/latest/couchapp/install.html), un script permettant notamment de publier son code dans CouchDB
+- CouchDB (doit être lancé sur le port 5984).
 
 ## Préparation du TP
 
-L'interface utilisateur de CouchdDB se trouve à l'adresse <http://127.0.0.1:5984/_utils>.
+1. Ouvrez l'interface Web d'administration de CouchDB :
+- http://192.168.99.100:5984/_utils (si vous êtes sous Windows Famille),
+- http://127.0.0.1:5984/_utils (dans tous les autres cas).
 
-- S'il y a une base de données nommée "cuicui", supprimez la.
-- S'il y a un dossier sur le bureau nommé "TP-CouchDB", supprimez le.
-- Dans un terminal, tapez : 
-```shell
-cd Desktop
-git clone --branch TP2 https://github.com/benel/TP-CouchDB.git
-cd TP-CouchDB
-couchapp push
-```
-- Dans l'interface utilisateur de CouchDB, listez tous les documents. À quoi correspond le premier document ? Par la suite, ne vous intéressez qu'aux autres documents. 
-- Observez également le résultat brut de l'API (et son URI), comment s'appelle apparemment cette vue par défaut ? Comment est-elle triée ?
-- Dans l'interface utilisateur de CouchDB, trouvez l'option qui permet de voir le contenu des documents. Observez également le résultat brut de l'API (et son URI), comment s'appelle cette option ?
-- Repérez dans les résultats les noms et la structure des différents attributs.
+2. Faites une réplication de la base de données distante <https://ca644497-bc40-4f8d-8125-bec7f71d8875-bluemix.cloudant.com/cuicui>, la nouvelle base de données s'appellera `cuicui`.
+
+3. Listez tous les documents. À quoi correspond le premier document ? Par la suite, ne vous intéressez qu'aux autres documents. Repérez dans les résultats les noms et la structure des différents attributs, vous en aurez besoin pour la suite.
 
 ## Trier pour sélectionner
 
