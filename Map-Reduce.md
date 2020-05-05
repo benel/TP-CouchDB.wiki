@@ -2,12 +2,12 @@ Le patron de conception Map/Reduce, en décomposant un traitement synthétique e
 
 ## Pré-requis (si vous utilisez vos propres machines)
 
-- CouchDB (doit tourner sur le port 5984).
+- CouchDB doit tourner sur votre machine sur le port 5984.
 
 ## Préparation du TP
 
 1. Ouvrez l'interface Web d'administration de CouchDB :
-- http://192.168.99.100:5984/_utils (si vous êtes sous Windows Famille),
+- http://192.168.99.100:5984/_utils (si vous l'avez lancé avec Docker Toolbox),
 - http://127.0.0.1:5984/_utils (dans tous les autres cas).
 
 2. Faites une réplication de la base de données distante `https://ca644497-bc40-4f8d-8125-bec7f71d8875-bluemix.cloudant.com/cuicui`, la nouvelle base de données s'appellera `cuicui`.
