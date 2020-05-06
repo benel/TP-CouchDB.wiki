@@ -26,7 +26,7 @@ Le patron de conception Map/Reduce, en décomposant un traitement synthétique e
 ### par hashtag
 
 - Dans votre design document, créez une vue nommée `by_hashtag` triant les tweets par hashtag. Attention : il peut y avoir plusieurs hashtags (il faut donc plusieurs émissions de clefs), et par ailleurs ils sont incorporés au texte du message. Vérifiez le résultat comme précédemment.
-- En utilisant les options de requête, faites une sélection sur un des hashtags. Attention `#` a un sens particulier en HTTP, il faudra donc le translittérer en `%23`.
+- En utilisant les options de requête, faites une sélection sur un des hashtags.
 
 [[CORRECTION](https://github.com/benel/TP-CouchDB/commit/d9715fb8f3dbc2bebcafba713ba9a5fb39b75668)]
 
